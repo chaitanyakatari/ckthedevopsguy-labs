@@ -5,6 +5,7 @@ Each video takes one real error, reproduces its real causes on a real service, a
 
 | Video | Folder |
 |---|---|
+| [Terraform Invalid for_each / count argument: 9 causes, fixed live](https://youtu.be/Bv4gVysU9J8) | [`terraform-invalidforeach/`](terraform-invalidforeach/) |
 | [Terraform Error acquiring the state lock: 7 causes on an S3 backend, fixed live](https://youtu.be/gZGaUoDeQzo) | [`terraform-statelock/`](terraform-statelock/) |
 | [Kubernetes Ingress 502, 503, 504: every cause, reproduced and fixed live](https://youtu.be/RBaryU1dW6o) | [`ingress/`](ingress/) |
 | [Kubernetes: 2 more causes, from the comments](https://youtu.be/U8N-DLM4oKc) | [`fromcomments/`](fromcomments/) |
