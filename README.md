@@ -1,10 +1,11 @@
 # CK The DevOps Guy: Labs
 
 Manifests and sample apps from the videos on **[youtube.com/@CKTheDevOpsGuy](https://www.youtube.com/@CKTheDevOpsGuy)**.
-Each video takes one real error, reproduces its real causes on a real service, and fixes each one live. Everything you need to follow along is here.
+Error videos reproduce the real causes of one error on a real service and fix each one live; the hands-on courses (Docker, more coming) prove each concept live. Everything you need to follow along is here.
 
 | Video | Folder |
 |---|---|
+| [What is a Docker container really? A Linux process, proven live](https://youtu.be/r0YqNTYSJcs) | [`docker-container/`](docker-container/) |
 | [Terraform Error: Cycle: 10 causes, fixed live](https://youtu.be/ZVXJ-F-A3VQ) | [`terraform-cycle/`](terraform-cycle/) |
 | [Terraform Invalid for_each / count argument: 9 causes, fixed live](https://youtu.be/Bv4gVysU9J8) | [`terraform-invalidforeach/`](terraform-invalidforeach/) |
 | [Terraform Error acquiring the state lock: 7 causes on an S3 backend, fixed live](https://youtu.be/gZGaUoDeQzo) | [`terraform-statelock/`](terraform-statelock/) |
@@ -26,6 +27,6 @@ Each video takes one real error, reproduces its real causes on a real service, a
 | [Kubernetes HPA Not Scaling: every cause, reproduced and fixed live](https://youtu.be/X7rBvGi6ujc) | [`hpa/`](hpa/) |
 | [Kubernetes CronJob Not Running: every cause, reproduced and fixed live](https://youtu.be/UQbU7HyRkwQ) | [`cronjob/`](cronjob/) |
 
-You need a local Kubernetes cluster (kind recommended; Docker Desktop or minikube also work) and `kubectl`.
+Kubernetes labs need a local cluster (kind recommended; Docker Desktop or minikube also work) and `kubectl`. Docker labs need only Docker. Terraform labs list their own requirements.
 
 Need help with Kubernetes, CI/CD or cloud costs? **[ckthedevopsguy.com](https://ckthedevopsguy.com)**
