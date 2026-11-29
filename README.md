@@ -16,23 +16,23 @@ One Kubernetes error per video, its real causes reproduced on a real cluster and
 
 | Video | Folder |
 |---|---|
-| [Kubernetes Ingress 502 Bad Gateway, 503, 504 Gateway Timeout: Every Cause, Fixed Live](https://youtu.be/RBaryU1dW6o) | [`ingress/`](ingress/) |
-| [Readiness Probe Failed: context deadline exceeded + Volume Node Affinity Conflict, Fixed Live](https://youtu.be/U8N-DLM4oKc) | [`fromcomments/`](fromcomments/) |
-| [Kubernetes Pod Evicted: Every Cause, Reproduced and Fixed Live](https://youtu.be/HBmxbUFjAyA) | [`evicted/`](evicted/) |
-| [kubectl drain Blocked by a PodDisruptionBudget: Every Cause, Fixed Live](https://youtu.be/s2DACOfRuUk) | [`pdbdrain/`](pdbdrain/) |
-| [Kubernetes ImagePullBackOff: Every Cause, Reproduced and Fixed Live](https://youtu.be/Q9iivK18sqQ) | [`imagepullbackoff/`](imagepullbackoff/) |
-| [Kubernetes Pod Stuck in Pending: Every Cause, Reproduced and Fixed Live](https://youtu.be/r_57sxRIfaE) | [`pending/`](pending/) |
-| [Kubernetes CreateContainerConfigError: Every Cause, Reproduced and Fixed Live](https://youtu.be/bpZgjtk2178) | [`createcontainerconfigerror/`](createcontainerconfigerror/) |
-| [Kubernetes Readiness Probe Failed (Running but 0/1 READY): Every Cause, Fixed Live](https://youtu.be/7SBmD49nmiE) | [`readinessprobe/`](readinessprobe/) |
-| [Kubernetes Service Not Reachable: Every Cause, Reproduced and Fixed Live](https://youtu.be/FU7Ysfl8gZw) | [`servicenotreachable/`](servicenotreachable/) |
-| [Kubernetes DNS Failures (Could not resolve host): Every Cause, Fixed Live](https://youtu.be/cLwmaKqMT4o) | [`dns/`](dns/) |
-| [Kubernetes PVC Stuck in Pending: Every Cause, Reproduced and Fixed Live](https://youtu.be/X_J2yib00B0) | [`pvcpending/`](pvcpending/) |
-| [Kubernetes Node NotReady: Every Cause, Reproduced and Fixed Live](https://youtu.be/kBOQxasTQP4) | [`nodenotready/`](nodenotready/) |
-| [Kubernetes RBAC "forbidden": Every Cause, Reproduced and Fixed Live](https://youtu.be/LdSjAUdjD7M) | [`rbacforbidden/`](rbacforbidden/) |
-| [Kubernetes Pod Stuck in Terminating: Every Cause, Reproduced and Fixed Live](https://youtu.be/WociR47yGRU) | [`terminating/`](terminating/) |
-| [Kubernetes HPA Not Scaling (unknown targets): Every Cause, Fixed Live](https://youtu.be/X7rBvGi6ujc) | [`hpa/`](hpa/) |
-| [Kubernetes CronJob Not Running: Every Cause, Reproduced and Fixed Live](https://youtu.be/UQbU7HyRkwQ) | [`cronjob/`](cronjob/) |
-| [Kubernetes CrashLoopBackOff: 6 Real Causes, Broken and Fixed Live](https://youtu.be/wVieweYn-cM) | [`crashloopbackoff/`](crashloopbackoff/) |
+| [502 Bad Gateway Kubernetes Ingress (plus 503, 504): 11 Causes, Fixed Live](https://youtu.be/RBaryU1dW6o) | [`ingress/`](ingress/) |
+| [Readiness probe failed: context deadline exceeded + volume node affinity conflict](https://youtu.be/U8N-DLM4oKc) | [`fromcomments/`](fromcomments/) |
+| [Kubernetes Pod Evicted: 5 Causes and How to Fix Each (Live)](https://youtu.be/HBmxbUFjAyA) | [`evicted/`](evicted/) |
+| [kubectl drain Cannot evict pod (PodDisruptionBudget): 7 Causes, Fixed Live](https://youtu.be/s2DACOfRuUk) | [`pdbdrain/`](pdbdrain/) |
+| [Kubernetes ImagePullBackOff: 7 Causes and How to Fix Each (Live)](https://youtu.be/Q9iivK18sqQ) | [`imagepullbackoff/`](imagepullbackoff/) |
+| [Kubernetes Pod Stuck in Pending: 9 Causes and How to Fix Each (Live)](https://youtu.be/r_57sxRIfaE) | [`pending/`](pending/) |
+| [Kubernetes CreateContainerConfigError: 7 Causes and Fixes (Live)](https://youtu.be/bpZgjtk2178) | [`createcontainerconfigerror/`](createcontainerconfigerror/) |
+| [Kubernetes Readiness probe failed, Pod 0/1 READY: 8 Causes, Fixed Live](https://youtu.be/7SBmD49nmiE) | [`readinessprobe/`](readinessprobe/) |
+| [Kubernetes Service Not Reachable: 8 Causes and How to Fix Each (Live)](https://youtu.be/FU7Ysfl8gZw) | [`servicenotreachable/`](servicenotreachable/) |
+| [Kubernetes DNS: Could not resolve host - 6 Causes, Fixed Live](https://youtu.be/cLwmaKqMT4o) | [`dns/`](dns/) |
+| [Kubernetes PVC Stuck in Pending: 6 Causes and How to Fix Each (Live)](https://youtu.be/X_J2yib00B0) | [`pvcpending/`](pvcpending/) |
+| [Kubernetes Node NotReady: 3 Causes and How to Fix Each (Live)](https://youtu.be/kBOQxasTQP4) | [`nodenotready/`](nodenotready/) |
+| [Kubernetes RBAC Forbidden (cannot list resource): 7 Causes, Fixed Live](https://youtu.be/LdSjAUdjD7M) | [`rbacforbidden/`](rbacforbidden/) |
+| [Kubernetes Pod Stuck in Terminating: 4 Causes and Fixes (Live)](https://youtu.be/WociR47yGRU) | [`terminating/`](terminating/) |
+| [Kubernetes HPA Not Scaling (targets unknown): 6 Causes, Fixed Live](https://youtu.be/X7rBvGi6ujc) | [`hpa/`](hpa/) |
+| [Kubernetes CronJob Not Running: 7 Causes and How to Fix Each (Live)](https://youtu.be/UQbU7HyRkwQ) | [`cronjob/`](cronjob/) |
+| [Kubernetes CrashLoopBackOff: 6 Causes and How to Fix Each (Live)](https://youtu.be/wVieweYn-cM) | [`crashloopbackoff/`](crashloopbackoff/) |
 
 ### 🟪 Terraform errors, fixed live
 
@@ -40,9 +40,9 @@ One Terraform error per video, its real causes reproduced and fixed live. **[Wat
 
 | Video | Folder |
 |---|---|
-| [Terraform Error: Cycle: 10 Causes, Fixed Live](https://youtu.be/ZVXJ-F-A3VQ) | [`terraform-cycle/`](terraform-cycle/) |
-| [Terraform Invalid for_each argument / Invalid count argument: 9 Causes, Fixed Live](https://youtu.be/Bv4gVysU9J8) | [`terraform-invalidforeach/`](terraform-invalidforeach/) |
-| [Terraform Error acquiring the state lock: 7 Causes on an S3 Backend, Fixed Live](https://youtu.be/gZGaUoDeQzo) | [`terraform-statelock/`](terraform-statelock/) |
+| [Terraform Error: Cycle - 10 Causes and How to Fix Each (Live)](https://youtu.be/ZVXJ-F-A3VQ) | [`terraform-cycle/`](terraform-cycle/) |
+| [Terraform Invalid for_each argument / Invalid count: 9 Causes (Live)](https://youtu.be/Bv4gVysU9J8) | [`terraform-invalidforeach/`](terraform-invalidforeach/) |
+| [Terraform Error acquiring the state lock: 7 Causes and Fixes (Live)](https://youtu.be/gZGaUoDeQzo) | [`terraform-statelock/`](terraform-statelock/) |
 
 ### What you need
 
