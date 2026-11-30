@@ -53,6 +53,15 @@ Helm from the ground up, each concept shown live on a real Kubernetes cluster. V
 | Helm tutorial: what helm install, upgrade and rollback really do (Helm 4, live) | [`helm-basics/`](helm-basics/) |
 | Helm chart tutorial: your first Helm chart, from helm create to install (Helm 4) | [`helm-chart/`](helm-chart/) |
 
+### 🐙 Argo CD, hands-on
+
+GitOps with Argo CD from the ground up, each concept shown live on a real Kubernetes cluster. Videos coming soon on the channel.
+
+| Video | Folder |
+|---|---|
+| Argo CD tutorial for beginners: GitOps from zero, live (install, sync, self heal, prune) | [`argocd-basics/`](argocd-basics/) |
+| Argo CD OutOfSync after a successful sync? 4 causes, fixed live | [`argocd-outofsync/`](argocd-outofsync/) |
+
 ### What you need
 
 - **Docker labs:** Docker only.
