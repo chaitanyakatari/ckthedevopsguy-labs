@@ -1,6 +1,6 @@
 # CK The DevOps Guy: Labs
 
-Manifests, configs and sample apps from the videos on **[youtube.com/@CKTheDevOpsGuy](https://www.youtube.com/@CKTheDevOpsGuy)**, one folder per video, grouped by collection below. Everything you need to follow along is here.
+Manifests, configs and sample apps from the videos on **[youtube.com/@CKTheDevOpsGuy](https://www.youtube.com/@CKTheDevOpsGuy?sub_confirmation=1)**, one folder per video, grouped by collection below. Everything you need to follow along is here.
 
 ### 🐳 Docker, hands-on
 
