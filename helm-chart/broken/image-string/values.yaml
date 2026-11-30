@@ -1,0 +1,14 @@
+replicaCount: 1
+image: busybox:1.37
+service:
+  port: 80
+message: Hello from Helm
+env:
+  GREETING: hello
+  WORKERS: 4
+resources:
+  requests:
+    cpu: 10m
+    memory: 16Mi
+  limits:
+    memory: 32Mi
