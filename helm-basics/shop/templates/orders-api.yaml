@@ -1,0 +1,47 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ .Release.Name }}-orders-api
+spec:
+  replicas: {{ .Values.replicas }}
+  selector:
+    matchLabels:
+      app: {{ .Release.Name }}-orders-api
+  template:
+    metadata:
+      labels:
+        app: {{ .Release.Name }}-orders-api
+    spec:
+      terminationGracePeriodSeconds: 5
+      initContainers:
+        - name: wait-for-redis
+          image: busybox:1.37
+          command: ["sh", "-c", "until nc -z {{ .Release.Name }}-redis 6379; do sleep 1; done"]
+      containers:
+        - name: orders-api
+          image: {{ .Values.image.repository }}:{{ .Values.image.tag }}
+          imagePullPolicy: IfNotPresent
+          env:
+            - name: DATABASE_URL
+              value: postgres://orders@db/orders
+            - name: REDIS_HOST
+              value: {{ .Release.Name }}-redis
+            - name: CACHE_WARM_MB
+              value: "8"
+          ports:
+            - containerPort: 8080
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: 8080
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ .Release.Name }}-orders-api
+spec:
+  selector:
+    app: {{ .Release.Name }}-orders-api
+  ports:
+    - port: 80
+      targetPort: 8080

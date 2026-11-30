@@ -44,6 +44,15 @@ One Terraform error per video, its real causes reproduced and fixed live. **[Wat
 | [Terraform Invalid for_each argument / Invalid count: 9 Causes (Live)](https://youtu.be/Bv4gVysU9J8) | [`terraform-invalidforeach/`](terraform-invalidforeach/) |
 | [Terraform Error acquiring the state lock: 7 Causes and Fixes (Live)](https://youtu.be/gZGaUoDeQzo) | [`terraform-statelock/`](terraform-statelock/) |
 
+### ⎈ Helm, hands-on
+
+Helm from the ground up, each concept shown live on a real Kubernetes cluster. Videos coming soon on the channel.
+
+| Video | Folder |
+|---|---|
+| Helm tutorial: what helm install, upgrade and rollback really do (Helm 4, live) | [`helm-basics/`](helm-basics/) |
+| Helm chart tutorial: your first Helm chart, from helm create to install (Helm 4) | [`helm-chart/`](helm-chart/) |
+
 ### What you need
 
 - **Docker labs:** Docker only.
