@@ -4,11 +4,12 @@ Manifests, configs and sample apps from the videos on **[youtube.com/@CKTheDevOp
 
 ### 🐳 Docker, hands-on
 
-Docker from the ground up, each concept shown live. **[Watch all 1 video in the playlist ▶](https://www.youtube.com/playlist?list=PLXY_LJu1BrMY)**
+Docker from the ground up, each concept shown live. **[Watch all 2 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLXY_LJu1BrMY)**
 
 | Video | Folder |
 |---|---|
 | [What is a Docker container really? A Linux process, proven live](https://youtu.be/r0YqNTYSJcs) | [`docker-container/`](docker-container/) |
+| [Docker image layers explained: why deleting a file doesn't shrink your image](https://youtu.be/5y1nCLSgurQ) | [`docker-images/`](docker-images/) |
 
 ### ☸️ Kubernetes errors, fixed live
 
@@ -46,21 +47,21 @@ One Terraform error per video, its real causes reproduced and fixed live. **[Wat
 
 ### ⎈ Helm, hands-on
 
-Helm from the ground up, each concept shown live on a real Kubernetes cluster. Videos coming soon on the channel.
+Helm from the ground up, each concept shown live on a real Kubernetes cluster.
 
 | Video | Folder |
 |---|---|
-| Helm tutorial: what helm install, upgrade and rollback really do (Helm 4, live) | [`helm-basics/`](helm-basics/) |
-| Helm chart tutorial: your first Helm chart, from helm create to install (Helm 4) | [`helm-chart/`](helm-chart/) |
+| [Helm tutorial: what helm install, upgrade and rollback really do (Helm 4, live)](https://youtu.be/0DscNgfqWVk) | [`helm-basics/`](helm-basics/) |
+| [Helm chart tutorial: your first Helm chart, from helm create to install (Helm 4)](https://youtu.be/pEWNP3D-6C0) | [`helm-chart/`](helm-chart/) |
 
 ### 🐙 Argo CD, hands-on
 
-GitOps with Argo CD from the ground up, each concept shown live on a real Kubernetes cluster. Videos coming soon on the channel.
+GitOps with Argo CD from the ground up, each concept shown live on a real Kubernetes cluster.
 
 | Video | Folder |
 |---|---|
-| Argo CD tutorial for beginners: GitOps from zero, live (install, sync, self heal, prune) | [`argocd-basics/`](argocd-basics/) |
-| Argo CD OutOfSync after a successful sync? 4 causes, fixed live | [`argocd-outofsync/`](argocd-outofsync/) |
+| [Argo CD tutorial for beginners: GitOps from zero, live (install, sync, self heal, prune)](https://youtu.be/prA3uvN72Nk) | [`argocd-basics/`](argocd-basics/) |
+| [Argo CD OutOfSync after a successful sync? 4 causes, fixed live](https://youtu.be/d_jiYm6atYA) | [`argocd-outofsync/`](argocd-outofsync/) |
 
 ### What you need
 

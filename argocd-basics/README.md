@@ -1,6 +1,6 @@
 # GitOps and Argo CD from zero: install, sync, drift, self-heal and prune, shown live
 
-🎬 Watch the video: VIDEO_LINK
+🎬 Watch the video: https://youtu.be/prA3uvN72Nk
 
 The first video of **Argo CD, hands-on**. I scaled a Deployment to 5 replicas by hand, and a few seconds later it was back
 at 2: Argo CD put it back, because Git says 2. This lab goes from no Argo CD at all to that point: the core install, a

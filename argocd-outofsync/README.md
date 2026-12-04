@@ -1,6 +1,6 @@
 # Argo CD OutOfSync that never goes away: 4 causes, reproduced and fixed live
 
-🎬 Watch the video: VIDEO_LINK
+🎬 Watch the video: https://youtu.be/d_jiYm6atYA
 
 The second video of **Argo CD, hands-on**. `argocd app sync` says `successfully synced (all tasks run)`, and right after,
 `kubectl get applications` still says `OutOfSync`. This lab reproduces 4 causes of that, and fixes each one:

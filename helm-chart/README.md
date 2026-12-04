@@ -1,6 +1,6 @@
 # Your first Helm chart: templates, values, and 4 template mistakes fixed live
 
-🎬 Watch the video: VIDEO_LINK
+🎬 Watch the video: https://youtu.be/pEWNP3D-6C0
 
 The second video of **Helm, hands-on** (start with the first, What Helm really does, if releases and revisions are new
 to you). `helm lint` says the chart is fine, `--dry-run=server` says `Dry run complete`, and the install fails. This lab
