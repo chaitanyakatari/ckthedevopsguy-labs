@@ -4,7 +4,7 @@ Manifests, configs and sample apps from the videos on **[youtube.com/@CKTheDevOp
 
 ### 🐳 Docker, hands-on
 
-Docker from the ground up, each concept shown live. **[Watch all 7 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLXY_LJu1BrMY)**
+Docker from the ground up, each concept shown live. **[Watch all 8 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLXY_LJu1BrMY)**
 
 | Video | Folder |
 |---|---|
@@ -15,6 +15,7 @@ Docker from the ground up, each concept shown live. **[Watch all 7 videos in the
 | [Docker containers can't talk to each other? Docker networking explained live: bridge, DNS and -p](https://youtu.be/RBUCgS82f7U) | [`docker-networking/`](docker-networking/) |
 | [Why your Docker build is slow: Docker layer caching, COPY order and .dockerignore, shown live](https://youtu.be/YmPdr1EbCEY) | [`docker-cache/`](docker-cache/) |
 | [Docker container exit code 137, OOMKilled: memory and CPU limits, swap and throttling, shown live](https://youtu.be/2UkcWWa-OIU) | [`docker-limits/`](docker-limits/) |
+| [Reduce Docker image size and harden it: 1.64GB to 114MB, non-root, distroless, read-only, live](https://youtu.be/L3yO0r0PDJk) | [`docker-harden/`](docker-harden/) |
 
 ### ☸️ Kubernetes errors, fixed live
 
