@@ -1,0 +1,4 @@
+FROM ck-dk5-sig:base
+COPY docker-entrypoint.sh /usr/local/bin/
+ENTRYPOINT ["docker-entrypoint.sh"]
+CMD ["--port", "8080"]

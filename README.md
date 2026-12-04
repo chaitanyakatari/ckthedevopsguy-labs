@@ -4,12 +4,14 @@ Manifests, configs and sample apps from the videos on **[youtube.com/@CKTheDevOp
 
 ### 🐳 Docker, hands-on
 
-Docker from the ground up, each concept shown live. **[Watch all 2 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLXY_LJu1BrMY)**
+Docker from the ground up, each concept shown live. **[Watch all 4 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLXY_LJu1BrMY)**
 
 | Video | Folder |
 |---|---|
 | [What is a Docker container really? A Linux process, proven live](https://youtu.be/r0YqNTYSJcs) | [`docker-container/`](docker-container/) |
 | [Docker image layers explained: why deleting a file doesn't shrink your image](https://youtu.be/5y1nCLSgurQ) | [`docker-images/`](docker-images/) |
+| [Your first Dockerfile: FROM, RUN, COPY, CMD and EXPOSE, written, built and proven live](https://youtu.be/llVtzaUk8VQ) | [`docker-dockerfile/`](docker-dockerfile/) |
+| [Docker CMD vs ENTRYPOINT: why docker stop waits, then exit code 137 (PID 1 and SIGTERM, shown live)](https://youtu.be/VtSZ_VvzyHg) | [`docker-entrypoint/`](docker-entrypoint/) |
 
 ### ☸️ Kubernetes errors, fixed live
 
