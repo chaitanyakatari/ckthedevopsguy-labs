@@ -1,6 +1,6 @@
 # What Helm really does: charts, releases and revisions, shown live
 
-🎬 Watch the video: VIDEO_LINK
+🎬 Watch the video: https://youtu.be/0DscNgfqWVk
 
 The first video of **Helm, hands-on**. I rolled a release back to revision 1, and `helm history` says revision 3. This
 lab walks through why: what a chart and a release are, where Helm keeps a release (by default, one Secret per revision), what

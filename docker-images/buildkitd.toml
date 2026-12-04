@@ -1,0 +1,3 @@
+# BuildKit runs in its own container: there, the lab registry is ck-dk2-registry:5000, and it speaks plain HTTP.
+[registry."ck-dk2-registry:5000"]
+  http = true
