@@ -1,0 +1,12 @@
+name: ck-dk11-shares
+services:
+  a:
+    image: ck-dk11-hog
+    command: hog spin 10
+    cpuset: "0"
+    cpu_shares: 1024
+  b:
+    image: ck-dk11-hog
+    command: hog spin 10
+    cpuset: "0"
+    cpu_shares: 512

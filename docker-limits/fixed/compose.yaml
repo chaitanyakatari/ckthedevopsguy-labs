@@ -1,0 +1,7 @@
+name: ck-dk11-lim
+services:
+  worker:
+    image: ck-dk11-hog
+    command: hog mem 100
+    mem_limit: 128m
+    memswap_limit: 128m
