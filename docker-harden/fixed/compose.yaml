@@ -1,0 +1,13 @@
+services:
+  api:
+    image: ck-dk15-orders:hard
+    container_name: ck-dk15-api
+    ports:
+      - "8115:8000"
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
