@@ -4,7 +4,7 @@ Manifests, configs and sample apps from the videos on **[youtube.com/@CKTheDevOp
 
 ### 🐳 Docker, hands-on
 
-Docker from the ground up, each concept shown live. **[Watch all 6 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLXY_LJu1BrMY)**
+Docker from the ground up, each concept shown live. **[Watch all 7 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLXY_LJu1BrMY)**
 
 | Video | Folder |
 |---|---|
@@ -14,6 +14,7 @@ Docker from the ground up, each concept shown live. **[Watch all 6 videos in the
 | [Docker CMD vs ENTRYPOINT: why docker stop waits, then exit code 137 (PID 1 and SIGTERM, shown live)](https://youtu.be/VtSZ_VvzyHg) | [`docker-entrypoint/`](docker-entrypoint/) |
 | [Docker containers can't talk to each other? Docker networking explained live: bridge, DNS and -p](https://youtu.be/RBUCgS82f7U) | [`docker-networking/`](docker-networking/) |
 | [Why your Docker build is slow: Docker layer caching, COPY order and .dockerignore, shown live](https://youtu.be/YmPdr1EbCEY) | [`docker-cache/`](docker-cache/) |
+| [Docker container exit code 137, OOMKilled: memory and CPU limits, swap and throttling, shown live](https://youtu.be/2UkcWWa-OIU) | [`docker-limits/`](docker-limits/) |
 
 ### ☸️ Kubernetes errors, fixed live
 
