@@ -1,0 +1,12 @@
+name: ck-dk9-sick
+services:
+  sick:
+    image: alpine:3.22
+    container_name: ck-dk9-sick
+    command: sleep 3600
+    restart: always
+    healthcheck:
+      test: ["CMD", "false"]
+      interval: 2s
+      start_period: 20s
+      start_interval: 2s
