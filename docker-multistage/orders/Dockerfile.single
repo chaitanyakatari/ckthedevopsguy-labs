@@ -1,0 +1,6 @@
+FROM golang:1.27
+WORKDIR /src
+COPY go.mod main.go ./
+RUN go build -o /usr/local/bin/orders-api .
+EXPOSE 8080
+CMD ["orders-api"]
