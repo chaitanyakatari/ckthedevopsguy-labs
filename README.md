@@ -4,7 +4,7 @@ Manifests, configs and sample apps from the videos on **[youtube.com/@CKTheDevOp
 
 ### 🐳 Docker, hands-on
 
-Docker from the ground up, each concept shown live. **[Watch all 11 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLXY_LJu1BrMY)**
+Docker from the ground up, each concept shown live. **[Watch all 12 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLXY_LJu1BrMY)**
 
 | Video | Folder |
 |---|---|
@@ -19,6 +19,7 @@ Docker from the ground up, each concept shown live. **[Watch all 11 videos in th
 | [Docker multi-stage build: reduce Docker image size from 1.43GB to 12.5MB (Go app, measured live)](https://youtu.be/0u9ycfWGREM) | [`docker-multistage/`](docker-multistage/) |
 | [Docker Compose depends_on doesn't wait for the database: healthcheck and service_healthy, live](https://youtu.be/ZdxwRkxv4HQ) | [`docker-health/`](docker-health/) |
 | [Docker volume vs bind mount vs tmpfs: what survives docker rm, and where volumes are stored, live](https://youtu.be/hnLIxnZuDto) | [`docker-volumes/`](docker-volumes/) |
+| [Docker build secrets: a password in docker history (ARG vs ENV), fixed with --secret, live](https://youtu.be/_rAcm3fgyvg) | [`docker-env/`](docker-env/) |
 
 ### ☸️ Kubernetes errors, fixed live
 
