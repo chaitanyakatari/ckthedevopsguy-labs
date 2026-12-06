@@ -1,0 +1,19 @@
+name: ck-dk9-shop
+services:
+  web:
+    image: nginx:alpine
+    ports: ["${WEB_PORT}:80"]
+    volumes: ["./web/default.conf:/etc/nginx/conf.d/default.conf:ro"]
+    depends_on: [api]
+  api:
+    build: ./api
+    environment:
+      REDIS_HOST: redis
+      APP_ENV: ${APP_ENV}
+    depends_on: [redis]
+  redis:
+    image: redis:7.4-alpine
+    command: redis-server --appendonly yes
+    volumes: ["redis-data:/data"]
+volumes:
+  redis-data:
