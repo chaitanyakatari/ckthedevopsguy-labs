@@ -2,6 +2,14 @@
 
 Manifests, configs and sample apps from the videos on **[youtube.com/@CKTheDevOpsGuy](https://www.youtube.com/@CKTheDevOpsGuy?sub_confirmation=1)**, one folder per video, grouped by collection below. Everything you need to follow along is here.
 
+### 🔴 Jenkins, zero to hero
+
+Jenkins from scratch for beginners, every step shown live on a real Jenkins. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLdHoDHKVmHmE)**
+
+| Video | Lab files |
+|---|---|
+| [Install Jenkins in Docker (Mac, Linux, Windows): the setup wizard, every screen explained](https://youtu.be/i3IWgJeq7oc) | [`jenkins-install/`](jenkins-install/) |
+
 ### 🐳 Docker, hands-on
 
 Docker from the ground up, each concept shown live. **[Watch all 13 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLXY_LJu1BrMY)**
