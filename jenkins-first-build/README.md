@@ -1,6 +1,6 @@
 # Is Jenkins dead in 2026? What Jenkins is, and your first build
 
-🎬 Watch the video: https://youtu.be/8jdRBuxmoYQ
+🎬 Watch the video: https://youtu.be/WJ1pfdhcOH0
 
 Part of **Jenkins, zero to hero**, a beginner course where every step is shown live on a real Jenkins.
 We check whether Jenkins is still alive (numbers only, checked on 8 Dec 2026), explain CI/CD and Jenkins in plain words,
@@ -35,9 +35,12 @@ pipeline {
 (Compacted; the repo's file has one step per line.) If a test check fails, `OrdersTest` exits with code 1, the `sh`
 step fails, and Jenkins marks the build as failed.
 
-See it from the terminal:
+See it on your machine:
 ```bash
-curl -s https://raw.githubusercontent.com/chaitanyakatari/jenkins-first-build/main/Jenkinsfile
+git clone https://github.com/chaitanyakatari/jenkins-first-build.git
+cd jenkins-first-build
+cat Jenkinsfile
+cat test/OrdersTest.java
 ```
 
 ## 3. Create the job
