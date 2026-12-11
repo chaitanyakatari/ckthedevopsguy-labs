@@ -2,6 +2,14 @@
 
 Manifests, configs and sample apps from the videos on **[youtube.com/@CKTheDevOpsGuy](https://www.youtube.com/@CKTheDevOpsGuy?sub_confirmation=1)**, one folder per video, grouped by collection below. Everything you need to follow along is here.
 
+### 💻 Terminal, zero to hero
+
+The terminal from your very first minute, every command and every beginner mistake shown live. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLRy-DYMkM9BQ)**
+
+| Video | Lab files |
+|---|---|
+| [Terminal for beginners (Mac): you opened it a minute ago. What every word on that screen means](https://youtu.be/ShkhzqjFFII) | [`terminal-mac/`](terminal-mac/) |
+
 ### 🔴 Jenkins, zero to hero
 
 Jenkins from scratch for beginners, every step shown live on a real Jenkins. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLdHoDHKVmHmE)**
