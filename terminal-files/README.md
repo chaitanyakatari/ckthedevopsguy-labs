@@ -71,4 +71,4 @@ Permission denied? Don't add `sudo`: stop and check what you're deleting.
 Not run in the video, from Microsoft's documentation. `rm` (Remove-Item) skips the Recycle Bin too. `-i`, `-rf` and `-F` don't exist: use `-Confirm`, or `-Recurse -Force`. `rm *.txt -WhatIf` previews what would go. A folder with files in it asks first. `ls -Force` shows hidden files. WSL works exactly as shown.
 
 ## Next
-command not found? PATH explained.
+[command not found? PATH explained](https://youtu.be/A-Y2Ai6UHtI) ([lab](../terminal-path/)).
