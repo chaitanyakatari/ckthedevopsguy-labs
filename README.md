@@ -10,6 +10,7 @@ The terminal from your very first minute, every command and every beginner mista
 |---|---|
 | [Terminal for beginners (Mac): you opened it a minute ago. What every word on that screen means](https://youtu.be/ShkhzqjFFII) | [`terminal-mac/`](terminal-mac/) |
 | [Terminal for beginners (Linux): you opened it a minute ago. What every word on that screen means](https://youtu.be/FKP6yKgg7t8) | [`terminal-linux/`](terminal-linux/) |
+| [Terminal commands for beginners: the 12 you'll type every single day](https://youtu.be/FFnGf1f9Esc) | [`terminal-commands/`](terminal-commands/) |
 
 ### 🔴 Jenkins, zero to hero
 
