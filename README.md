@@ -10,7 +10,8 @@ The terminal from your very first minute, every command and every beginner mista
 |---|---|
 | [Terminal for beginners (Mac): you opened it a minute ago. What every word on that screen means](https://youtu.be/ShkhzqjFFII) | [`terminal-mac/`](terminal-mac/) |
 | [Terminal for beginners (Linux): you opened it a minute ago. What every word on that screen means](https://youtu.be/FKP6yKgg7t8) | [`terminal-linux/`](terminal-linux/) |
-| [Terminal commands for beginners: the 12 you'll type every single day](https://youtu.be/FFnGf1f9Esc) | [`terminal-commands/`](terminal-commands/) |
+| [Terminal commands for beginners: the 12 you'll type every single day](https://youtu.be/sgIIpN-QHHo) | [`terminal-commands/`](terminal-commands/) |
+| [Files and folders from the terminal: mkdir, rmdir, and the rm mistake that deletes for real](https://youtu.be/qNCd5v0gkqg) | [`terminal-files/`](terminal-files/) |
 
 ### 🔴 Jenkins, zero to hero
 
