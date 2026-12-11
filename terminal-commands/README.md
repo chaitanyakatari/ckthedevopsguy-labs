@@ -1,6 +1,6 @@
 # Terminal commands for beginners: the 12 you'll type every single day
 
-Lab for the video: https://youtu.be/FFnGf1f9Esc
+Lab for the video: https://youtu.be/sgIIpN-QHHo
 New to the terminal? Day one first: [Mac](https://youtu.be/ShkhzqjFFII) · [Linux](https://youtu.be/FKP6yKgg7t8)
 
 Recorded on a Mac (macOS 27.2.1, zsh 5.9). All 12 work the same in bash on Linux and in WSL on Windows; a few error messages are worded differently there.
@@ -69,4 +69,4 @@ history
 pwd, ls, cd, clear, cat, cp, mv, echo, mkdir and history work. No `touch`: use `ni notes.txt` (New-Item). No `grep`: use `sls` (Select-String, already ignores capitals). Re-run a command: `r 5`, not `!5`.
 
 ## Next
-Files and folders, and `rm`: the command that deletes for real.
+[Files and folders, and `rm`: the command that deletes for real](https://youtu.be/qNCd5v0gkqg) ([lab](../terminal-files/)).
