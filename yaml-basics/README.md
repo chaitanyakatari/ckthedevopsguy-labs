@@ -28,7 +28,7 @@ Five of them are broken on purpose:
 | twice.yaml | `debug` twice | `8:1 error duplication of key "debug" in mapping` |
 | compose.yaml | `ports` two spaces too far left | nothing (it is valid YAML). `docker compose up -d` says `services.ports must be a mapping` |
 
-Install yamllint: Mac `brew install yamllint` · Ubuntu, Debian, WSL `sudo apt install yamllint` · anywhere with Python `pip install yamllint`. Check: `yamllint --version`.
+Install yamllint: Mac `brew install yamllint` · Ubuntu, Debian, WSL `sudo apt install yamllint` · anywhere with Python `pip install --user yamllint`. Check: `yamllint --version`.
 
 The fixed compose.yaml (http://localhost:8090 shows "Welcome to nginx!" after `docker compose up -d`):
 
