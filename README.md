@@ -62,6 +62,7 @@ Vim from your very first minute: get out, make a real edit, and every beginner m
 |---|---|
 | [How to exit Vim (for beginners): get OUT, then make your first edit](https://youtu.be/mi4LfFqZNe0) | [`vim-exit/`](vim-exit/) |
 | [Vim modes for beginners: normal, insert and visual, and moving around (h j k l)](https://youtu.be/3_LiMOqLUCY) | [`vim-modes/`](vim-modes/) |
+| [Vim copy and paste for beginners: yy, dd, p, and undo with u](https://youtu.be/xJe38klrkU0) | [`vim-edit/`](vim-edit/) |
 
 ### 🐚 Bash scripting, zero to hero
 
