@@ -13,6 +13,7 @@ The terminal from your very first minute, every command and every beginner mista
 | [Terminal commands for beginners: the 12 you'll type every single day](https://youtu.be/sgIIpN-QHHo) | [`terminal-commands/`](terminal-commands/) |
 | [Files and folders from the terminal: mkdir, rmdir, and the rm mistake that deletes for real](https://youtu.be/qNCd5v0gkqg) | [`terminal-files/`](terminal-files/) |
 | [PATH explained for beginners: why "command not found" happens, and the fix](https://youtu.be/A-Y2Ai6UHtI) | [`terminal-path/`](terminal-path/) |
+| [Homebrew for beginners: install anything from the terminal (and what brew really did)](https://youtu.be/BpJbM5E08BI) | [`terminal-homebrew/`](terminal-homebrew/) |
 
 ### 🔴 Jenkins, zero to hero
 
