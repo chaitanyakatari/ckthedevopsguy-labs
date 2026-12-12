@@ -50,6 +50,7 @@ Vim from your very first minute: get out, make a real edit, and every beginner m
 | Video | Lab files |
 |---|---|
 | [How to exit Vim (for beginners): get OUT, then make your first edit](https://youtu.be/mi4LfFqZNe0) | [`vim-exit/`](vim-exit/) |
+
 ### 🟣 JSON and YAML, zero to hero
 
 JSON and YAML for complete beginners: read any config file, and fix the mistakes everyone makes, every error from a real tool. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLEXpq24IeeY4)**
