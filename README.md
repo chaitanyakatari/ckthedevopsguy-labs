@@ -46,6 +46,14 @@ PostgreSQL from day one: run it in Docker, connect with psql, keep your data, an
 | [psql for beginners: show tables, describe a table, switch database, exit](https://youtu.be/VQY5z9INyF4) | [`postgres-psql/`](postgres-psql/) |
 | [SQL for beginners on PostgreSQL: UPDATE without WHERE, quotes, and how to undo with ROLLBACK](https://youtu.be/P6SzM2hcSn8) | [`postgres-sql/`](postgres-sql/) |
 
+### 🔑 SSH, zero to hero
+
+SSH from day one: log in to a real server, make a key, and every beginner mistake shown live and fixed. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLQZ0yCk_kYFY)**
+
+| Video | Lab files |
+|---|---|
+| [SSH for beginners: log in to a server with a key, not a password](https://youtu.be/ePiMCSEu0mU) | [`ssh-first-login/`](ssh-first-login/) |
+
 ### 📝 Vim for beginners
 
 Vim from your very first minute: get out, make a real edit, and every beginner mistake shown live and fixed. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLJmKjBB2N4CE)**
