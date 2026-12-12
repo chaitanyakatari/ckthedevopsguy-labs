@@ -96,4 +96,4 @@ WSL is a real Linux: everything works as shown, with `~/.bashrc`.
 Remove the line you added to `~/.zshrc` (nano, delete the line, save) if you don't want the practice folder in PATH. Then `cd /Users/Shared` and `rm -r practice`.
 
 ## Next
-Homebrew: install anything from the terminal.
+[Homebrew: install anything from the terminal](https://youtu.be/BpJbM5E08BI) ([lab](../terminal-homebrew/)).
