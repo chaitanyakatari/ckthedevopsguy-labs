@@ -61,7 +61,7 @@ Bash scripting from an empty file: write a script, run it, and every beginner mi
 
 | Video | Lab files |
 |---|---|
-| [Your first Bash script: write it, run it, fix it (Permission denied, command not found)](https://youtu.be/CyiKBypHf1U) | [`bash-first/`](bash-first/) |
+| [Bash scripting for beginners: your first script, and the Permission denied fix](https://youtu.be/CyiKBypHf1U) | [`bash-first/`](bash-first/) |
 
 ### 🔴 Jenkins, zero to hero
 
