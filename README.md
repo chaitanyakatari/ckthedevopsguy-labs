@@ -33,6 +33,7 @@ Git from day one, every command run for real: commits, undo, and the mistakes ev
 |---|---|
 | [What is Git and GitHub? Git for beginners: your first commit, step by step](https://youtu.be/gydYFA07N0E) | [`git-first-commit/`](git-first-commit/) |
 | [How to undo in Git: undo a commit, git add, or a changed file (reset vs revert vs restore)](https://youtu.be/DBMGUpv1XE8) | [`git-undo/`](git-undo/) |
+| [Git branches for beginners: create, switch, rename, delete (local and remote)](https://youtu.be/O_r7qLlUDZI) | [`git-branches/`](git-branches/) |
 
 ### 🐘 PostgreSQL, zero to hero
 
