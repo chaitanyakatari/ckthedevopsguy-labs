@@ -44,6 +44,7 @@ PostgreSQL from day one: run it in Docker, connect with psql, keep your data, an
 |---|---|
 | [PostgreSQL in Docker for beginners: run it, connect with psql, keep your data](https://youtu.be/okxIU0BgYd8) | [`postgres-docker/`](postgres-docker/) |
 | [psql for beginners: show tables, describe a table, switch database, exit](https://youtu.be/VQY5z9INyF4) | [`postgres-psql/`](postgres-psql/) |
+| [SQL for beginners on PostgreSQL: UPDATE without WHERE, quotes, and how to undo with ROLLBACK](https://youtu.be/P6SzM2hcSn8) | [`postgres-sql/`](postgres-sql/) |
 
 ### 📝 Vim for beginners
 
