@@ -58,6 +58,7 @@ JSON and YAML for complete beginners: read any config file, and fix the mistakes
 | Video | Lab files |
 |---|---|
 | [YAML for beginners: the indent that broke my deploy, and how to read any config file](https://youtu.be/xrnxrEqQm9c) | [`yaml-basics/`](yaml-basics/) |
+| [YAML lists vs maps: the dash that changes everything (Kubernetes and Docker Compose)](https://youtu.be/8CuvwOYRj5M) | [`yaml-lists/`](yaml-lists/) |
 
 ### 🔴 Jenkins, zero to hero
 
