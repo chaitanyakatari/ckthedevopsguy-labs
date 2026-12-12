@@ -1,6 +1,6 @@
 # Your first Bash script: the commands
 
-For the video [Your first Bash script: write it, run it, fix it (Permission denied, command not found)](https://youtu.be/CyiKBypHf1U) (Bash scripting, zero to hero, video 1). Blog post with the real screens: [ckthedevopsguy.com/blog/shfirst/](https://ckthedevopsguy.com/blog/shfirst/)
+For the video [Bash scripting for beginners: your first script, and the Permission denied fix](https://youtu.be/CyiKBypHf1U) (Bash scripting, zero to hero, video 1). Blog post with the real screens: [ckthedevopsguy.com/blog/shfirst/](https://ckthedevopsguy.com/blog/shfirst/)
 
 **Script won't run?** `Permission denied`: `chmod +x hello.sh`. `command not found`: type `./hello.sh`, not `hello.sh`. `cannot execute: required file not found`: Windows line endings, fixed with `sed -i 's/\r$//' hello.sh`.
 
