@@ -43,6 +43,14 @@ PostgreSQL from day one: run it in Docker, connect with psql, keep your data, an
 | [PostgreSQL in Docker for beginners: run it, connect with psql, keep your data](https://youtu.be/okxIU0BgYd8) | [`postgres-docker/`](postgres-docker/) |
 | [psql for beginners: show tables, describe a table, switch database, exit](https://youtu.be/VQY5z9INyF4) | [`postgres-psql/`](postgres-psql/) |
 
+### 📝 Vim for beginners
+
+Vim from your very first minute: get out, make a real edit, and every beginner mistake shown live and fixed. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLJmKjBB2N4CE)**
+
+| Video | Lab files |
+|---|---|
+| [How to exit Vim (for beginners): get OUT, then make your first edit](https://youtu.be/mi4LfFqZNe0) | [`vim-exit/`](vim-exit/) |
+
 ### 🔴 Jenkins, zero to hero
 
 Jenkins from scratch for beginners, every step shown live on a real Jenkins. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLdHoDHKVmHmE)**
