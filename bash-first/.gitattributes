@@ -1,0 +1,3 @@
+# Keep these files byte for byte: hello.sh with Linux line endings, hello-win.sh with Windows ones (CRLF)
+hello.sh text eol=lf
+hello-win.sh -text
