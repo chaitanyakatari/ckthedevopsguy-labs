@@ -24,6 +24,15 @@ The Linux command line from day one, every command run for real on an Ubuntu ser
 | [Linux command line for beginners: your first 15 commands, run for real](https://youtu.be/EFhRZ_BSyfo) | none needed: it starts from an empty home folder |
 | [Find files and text on Linux: find and grep for beginners](https://youtu.be/khdR2h1zA4k) | [`linux-find/`](linux-find/) |
 
+### 🌱 Git, zero to hero
+
+Git from day one, every command run for real: commits, undo, and the mistakes everyone makes, with the fix. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLPDVHHwVvUO8)**
+
+| Video | Lab files |
+|---|---|
+| [What is Git and GitHub? Git for beginners: your first commit, step by step](https://youtu.be/gydYFA07N0E) | [`git-first-commit/`](git-first-commit/) |
+| [How to undo in Git: undo a commit, git add, or a changed file (reset vs revert vs restore)](https://youtu.be/DBMGUpv1XE8) | [`git-undo/`](git-undo/) |
+
 ### 🔴 Jenkins, zero to hero
 
 Jenkins from scratch for beginners, every step shown live on a real Jenkins. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLdHoDHKVmHmE)**
