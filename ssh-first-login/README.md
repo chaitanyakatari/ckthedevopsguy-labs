@@ -84,3 +84,59 @@ ssh-keygen -R "[localhost]:2222"   # forget its fingerprint, so the next server 
 ```
 
 Your own key in `~/.ssh` (Windows: `C:\Users\<you>\.ssh`) stays: you'll use it for the rest of the course.
+
+## Video 2: the config file, so `ssh server` works
+
+For [SSH config file explained: stop typing ssh -p 2222 user@host](https://youtu.be/4OEfMkQZ1zE) (video 2). Blog post: [ckthedevopsguy.com/blog/ssconfig/](https://ckthedevopsguy.com/blog/ssconfig/)
+
+Put this in `~/.ssh/config` (Windows: `C:\Users\<you>\.ssh\config`), indented with spaces:
+
+```
+Host server
+    HostName localhost
+    Port 2222
+    User ck
+```
+
+Now `ssh server` does what `ssh -p 2222 ck@localhost` did. The name after `Host` is case-sensitive. If ssh says
+`Bad owner or permissions`, run `chmod 600 ~/.ssh/config` (Mac, Linux).
+
+A second key, with a passphrase, and a block that uses only that key:
+
+```
+ssh-keygen -t ed25519 -f ~/.ssh/work
+ssh-copy-id -i ~/.ssh/work.pub server
+```
+
+```
+Host work
+    HostName localhost
+    Port 2222
+    User ck
+    IdentityFile ~/.ssh/work
+    IdentitiesOnly yes
+```
+
+Type the passphrase once per session with the agent: `eval "$(ssh-agent)"` then `ssh-add ~/.ssh/work` (Mac, Linux).
+
+## Video 3: copy files with scp and rsync
+
+For [scp and rsync for beginners: copy files to and from a server](https://youtu.be/72v-zrUlHOc) (video 3). Blog post: [ckthedevopsguy.com/blog/sscopy/](https://ckthedevopsguy.com/blog/sscopy/)
+
+It uses the `Host server` block from video 2. Make the practice files in the folder you'll work in (bash, zsh and PowerShell):
+
+```
+mkdir notes
+echo "Q4 report: all good" | tee report.txt
+echo milk | tee notes/shop.txt
+echo "call the dentist" | tee notes/todo.txt
+ssh server "echo 12:00 app started | tee app.log"
+```
+
+```
+scp report.txt server:              # up: the colon means "on the server"
+scp server:app.log .                # down: the dot means "here"
+scp -r notes server:                # a folder needs -r
+rsync -av notes/ server:backup2     # the trailing slash copies what's inside notes
+rsync -av --delete --dry-run notes/ server:backup2   # preview before --delete removes anything
+```
