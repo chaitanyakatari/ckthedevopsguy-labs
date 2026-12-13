@@ -35,6 +35,7 @@ Git from day one, every command run for real: commits, undo, and the mistakes ev
 | [How to undo in Git: undo a commit, git add, or a changed file (reset vs revert vs restore)](https://youtu.be/DBMGUpv1XE8) | [`git-undo/`](git-undo/) |
 | [Git branches for beginners: create, switch, rename, delete (local and remote)](https://youtu.be/O_r7qLlUDZI) | [`git-branches/`](git-branches/) |
 | [git push, pull and fetch explained: "failed to push some refs" fixed live](https://youtu.be/ucI37YCaAGY) | [`git-remote/`](git-remote/) |
+| [How to resolve a Git merge conflict (and git merge --abort), for beginners](https://youtu.be/qk4PQYrF4WA) | [`git-merge/`](git-merge/) |
 
 ### 🐘 PostgreSQL, zero to hero
 
