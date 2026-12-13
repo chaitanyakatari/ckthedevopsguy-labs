@@ -82,6 +82,10 @@ JSON and YAML for complete beginners: read any config file, and fix the mistakes
 |---|---|
 | [YAML for beginners: the indent that broke my deploy, and how to read any config file](https://youtu.be/xrnxrEqQm9c) | [`yaml-basics/`](yaml-basics/) |
 | [YAML lists vs maps: the dash that changes everything (Kubernetes and Docker Compose)](https://youtu.be/8CuvwOYRj5M) | [`yaml-lists/`](yaml-lists/) |
+| YAML strings and quotes: when to quote, multi-line text, and values YAML changes behind your back (coming soon) | [`yaml-strings/`](yaml-strings/) |
+| JSON for beginners: read any API response, and the one comma that breaks it (coming soon) | [`json-basics/`](json-basics/) |
+| zsh: no matches found with jq? Pull any value out of JSON, the right way (coming soon) | [`jq-basics/`](jq-basics/) |
+| Edit YAML from the terminal with yq (and why it dropped my quotes) (coming soon) | [`yq-basics/`](yq-basics/) |
 
 ### 🐚 Bash scripting, zero to hero
 
