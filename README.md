@@ -58,6 +58,8 @@ SSH from day one: log in to a real server, make a key, and every beginner mistak
 | Video | Lab files |
 |---|---|
 | [SSH for beginners: log in to a server with a key, not a password](https://youtu.be/ePiMCSEu0mU) | [`ssh-first-login/`](ssh-first-login/) |
+| [SSH config file explained: stop typing ssh -p 2222 user@host (and ssh-agent for passphrases)](https://youtu.be/4OEfMkQZ1zE) | [`ssh-first-login/`](ssh-first-login/#video-2-the-config-file-so-ssh-server-works) |
+| [scp and rsync for beginners: copy files to and from a server (and the mistakes everyone makes)](https://youtu.be/72v-zrUlHOc) | [`ssh-first-login/`](ssh-first-login/#video-3-copy-files-with-scp-and-rsync) |
 
 ### 📝 Vim for beginners
 
