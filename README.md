@@ -75,6 +75,9 @@ Bash scripting from an empty file: write a script, run it, and every beginner mi
 | Video | Lab files |
 |---|---|
 | [Bash scripting for beginners: your first script, and the Permission denied fix](https://youtu.be/CyiKBypHf1U) | [`bash-first/`](bash-first/) |
+| [Bash variables and quotes for beginners: why name = ck says command not found](https://youtu.be/MXNtsHahCFM) | [`bash-vars/`](bash-vars/) |
+| [Bash if statements for beginners: check if a file exists, compare text and numbers](https://youtu.be/KyYVJb_AfS0) | [`bash-if/`](bash-if/) |
+| [Bash for and while loops for beginners: loop over files and read a file line by line](https://youtu.be/DjHxv89NDPM) | [`bash-loops/`](bash-loops/) |
 
 ### 🔴 Jenkins, zero to hero
 
