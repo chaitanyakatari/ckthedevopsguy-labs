@@ -47,6 +47,8 @@ PostgreSQL from day one: run it in Docker, connect with psql, keep your data, an
 | [PostgreSQL in Docker for beginners: run it, connect with psql, keep your data](https://youtu.be/okxIU0BgYd8) | [`postgres-docker/`](postgres-docker/) |
 | [psql for beginners: show tables, describe a table, switch database, exit](https://youtu.be/VQY5z9INyF4) | [`postgres-psql/`](postgres-psql/) |
 | [SQL for beginners on PostgreSQL: UPDATE without WHERE, quotes, and how to undo with ROLLBACK](https://youtu.be/P6SzM2hcSn8) | [`postgres-sql/`](postgres-sql/) |
+| [Why did my SQL JOIN drop a row? INNER vs LEFT JOIN on PostgreSQL](https://youtu.be/WQi7T4W8-3w) | [`postgres-joins/`](postgres-joins/) |
+| [psql: role "root" does not exist in Docker? PostgreSQL users, roles and passwords](https://youtu.be/LWTPqgWd6tY) | [`postgres-users/`](postgres-users/) |
 
 ### 🔑 SSH, zero to hero
 
