@@ -95,6 +95,7 @@ Make from day one: one word to build, test and run a project, and every Makefile
 | Video | Lab files |
 |---|---|
 | [Makefile for beginners: one word to build, test and run your project](https://youtu.be/paeepMmHOgc) | [`make-first/`](make-first/) |
+| [Makefile:2: \*\*\* missing separator. Stop. Tabs vs spaces, fixed for good](https://youtu.be/RtQKID4FrsM) | [`make-separator/`](make-separator/) |
 
 ### 🔴 Jenkins, zero to hero
 
