@@ -86,6 +86,15 @@ Bash scripting from an empty file: write a script, run it, and every beginner mi
 | [Bash for and while loops for beginners: loop over files and read a file line by line](https://youtu.be/DjHxv89NDPM) | [`bash-loops/`](bash-loops/) |
 | [Bash script arguments and exit codes: $1, $@, $? and set -e](https://youtu.be/J7w47TVNr6E) | [`bash-args/`](bash-args/) |
 | [Cron job not running? crontab -e explained, with the log, PATH and % fixes](https://youtu.be/T8nOJRPX-nc) | [`bash-cron/`](bash-cron/) |
+| [Bash script for DevOps: a health check and backup script, written live](https://youtu.be/8bxcVV3U6IU) | [`bash-project/`](bash-project/) |
+
+### 🔨 Makefile, zero to hero
+
+Make from day one: one word to build, test and run a project, and every Makefile error shown live and fixed. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLQYU4BGFTx_s)**
+
+| Video | Lab files |
+|---|---|
+| [Makefile for beginners: one word to build, test and run your project](https://youtu.be/paeepMmHOgc) | [`make-first/`](make-first/) |
 
 ### 🔴 Jenkins, zero to hero
 

@@ -1,6 +1,6 @@
 # Your first Makefile: the project files
 
-For the video "Makefile for beginners: one word to build, test and run your project" (Makefile, zero to hero, video 1) on [youtube.com/@CKTheDevOpsGuy](https://www.youtube.com/@CKTheDevOpsGuy?sub_confirmation=1).
+For the video [Makefile for beginners: one word to build, test and run your project](https://youtu.be/paeepMmHOgc) (Makefile, zero to hero, video 1). Blog post with the real screens: [ckthedevopsguy.com/blog/mkfirst/](https://ckthedevopsguy.com/blog/mkfirst/)
 
 Files:
 
