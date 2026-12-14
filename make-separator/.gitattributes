@@ -1,0 +1,3 @@
+# Keep both Makefiles byte for byte: Makefile has 4 spaces on line 2 on purpose, Makefile.fixed has a real TAB
+Makefile -text -whitespace
+Makefile.fixed -text -whitespace
