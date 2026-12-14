@@ -84,6 +84,8 @@ Bash scripting from an empty file: write a script, run it, and every beginner mi
 | [Bash variables and quotes for beginners: why name = ck says command not found](https://youtu.be/MXNtsHahCFM) | [`bash-vars/`](bash-vars/) |
 | [Bash if statements for beginners: check if a file exists, compare text and numbers](https://youtu.be/KyYVJb_AfS0) | [`bash-if/`](bash-if/) |
 | [Bash for and while loops for beginners: loop over files and read a file line by line](https://youtu.be/DjHxv89NDPM) | [`bash-loops/`](bash-loops/) |
+| [Bash script arguments and exit codes: $1, $@, $? and set -e](https://youtu.be/J7w47TVNr6E) | [`bash-args/`](bash-args/) |
+| [Cron job not running? crontab -e explained, with the log, PATH and % fixes](https://youtu.be/T8nOJRPX-nc) | [`bash-cron/`](bash-cron/) |
 
 ### 🔴 Jenkins, zero to hero
 
