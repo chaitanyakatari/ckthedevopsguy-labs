@@ -1,0 +1,11 @@
+{
+  "name": "notes",
+  "version": 2,
+  "debug": false,
+  "tags": ["web", "db"],
+  "owner": null,
+  "database": {
+    "host": "db",
+    "port": 5432
+  }
+}

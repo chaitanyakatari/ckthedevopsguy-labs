@@ -1,0 +1,3 @@
+---
+shopping: [milk, eggs, bread]
+database: {host: db, port: 5432}

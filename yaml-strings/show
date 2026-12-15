@@ -1,0 +1,7 @@
+#!/bin/sh
+# prints what Python's YAML reader (PyYAML) sees in a file
+.venv/bin/python - "$1" <<'PY'
+import sys, yaml
+for k, v in yaml.safe_load(open(sys.argv[1])).items():
+    print(f"{k}: {v!r}  ({type(v).__name__})")
+PY
