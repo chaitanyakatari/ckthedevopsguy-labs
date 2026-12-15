@@ -1,0 +1,2 @@
+# Keep the Makefile byte for byte: each recipe line starts with a real TAB (and utlis.py on the test line is on purpose)
+Makefile -text -whitespace
