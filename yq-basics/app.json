@@ -1,0 +1,1 @@
+{"name": "notes", "tags": ["web", "db"], "database": {"host": "db", "port": 5432}}

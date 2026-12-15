@@ -1,0 +1,2 @@
+# Keep tab.yaml byte for byte: line 6 starts with a real TAB on purpose (the mistake the video shows)
+tab.yaml -text -whitespace

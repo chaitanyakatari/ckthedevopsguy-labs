@@ -1,0 +1,11 @@
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: notes
+spec:
+  containers:
+    - name: web
+      image: nginx:alpine
+    - name: helper
+      image: busybox
