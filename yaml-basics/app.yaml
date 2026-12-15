@@ -1,0 +1,7 @@
+---
+app: notes
+version: 2
+debug: false
+database:
+  host: db
+  port: 5432

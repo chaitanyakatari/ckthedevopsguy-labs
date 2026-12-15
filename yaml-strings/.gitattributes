@@ -1,0 +1,2 @@
+# show is a shell script: keep its LF line endings on every checkout (a CRLF #!/bin/sh line breaks it)
+show text eol=lf

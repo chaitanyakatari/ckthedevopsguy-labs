@@ -1,0 +1,9 @@
+---
+countries:
+  - GB
+  - NO
+  - SE
+debug: yes
+version: 1.10
+port: 22:22
+zip: 01234
