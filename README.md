@@ -146,6 +146,7 @@ Python for DevOps from day one: venv and pip, reading JSON and YAML files, and r
 |---|---|
 | [error: externally-managed-environment? Fix pip with a Python venv (Linux, Mac, Windows)](https://youtu.be/EggcNOnATTw) | [`python-venv/`](python-venv/) |
 | [Python for DevOps: read JSON and YAML files, and run shell commands with subprocess](https://youtu.be/9dFAAthFtnI) | [`python-files/`](python-files/) |
+| [Python requests for DevOps: status codes, timeouts and retries (503, 404, ConnectionError)](https://youtu.be/Opwi_py1dOs) | [`python-api/`](python-api/) |
 
 ### 🔴 Jenkins, zero to hero
 
