@@ -69,6 +69,9 @@ SSH from day one: log in to a real server, make a key, and every beginner mistak
 | [SSH for beginners: log in to a server with a key, not a password](https://youtu.be/ePiMCSEu0mU) | [`ssh-first-login/`](ssh-first-login/) |
 | [SSH config file explained: stop typing ssh -p 2222 user@host (and ssh-agent for passphrases)](https://youtu.be/4OEfMkQZ1zE) | [`ssh-first-login/`](ssh-first-login/#video-2-the-config-file-so-ssh-server-works) |
 | [scp and rsync for beginners: copy files to and from a server (and the mistakes everyone makes)](https://youtu.be/72v-zrUlHOc) | [`ssh-first-login/`](ssh-first-login/#video-3-copy-files-with-scp-and-rsync) |
+| [ssh Permission denied (publickey): every cause, broken and fixed live (beginners)](https://youtu.be/7ZhwzMrfOsM) | [`ssh-first-login/`](ssh-first-login/#video-4-permission-denied-publickey-every-cause) |
+| [WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED: what it means, and the safe fix](https://youtu.be/kCrx5CR0cA4) | [`ssh-first-login/`](ssh-first-login/#video-5-remote-host-identification-has-changed) |
+| [SSH port forwarding explained: reach an app that isn't on the internet (ssh -L)](https://youtu.be/qjy2B_RJLhc) | [`ssh-first-login/`](ssh-first-login/#video-6-port-forwarding-reach-an-app-on-the-server) |
 
 ### 📝 Vim for beginners
 
