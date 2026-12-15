@@ -1,0 +1,13 @@
+all: dist/notes.tgz
+
+dist/notes.tgz: app.py utils.py
+	mkdir -p dist
+	tar -czf dist/notes.tgz app.py utils.py
+
+.venv/installed: requirements.txt
+	python3 -m venv .venv
+	.venv/bin/pip install -q -r requirements.txt
+	touch .venv/installed
+
+test: .venv/installed
+	.venv/bin/pytest -q
