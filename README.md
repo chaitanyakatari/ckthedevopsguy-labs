@@ -58,6 +58,7 @@ PostgreSQL from day one: run it in Docker, connect with psql, keep your data, an
 | [SQL for beginners on PostgreSQL: UPDATE without WHERE, quotes, and how to undo with ROLLBACK](https://youtu.be/P6SzM2hcSn8) | [`postgres-sql/`](postgres-sql/) |
 | [Why did my SQL JOIN drop a row? INNER vs LEFT JOIN on PostgreSQL](https://youtu.be/WQi7T4W8-3w) | [`postgres-joins/`](postgres-joins/) |
 | [psql: role "root" does not exist in Docker? PostgreSQL users, roles and passwords](https://youtu.be/LWTPqgWd6tY) | [`postgres-users/`](postgres-users/) |
+| [Dropped a table by mistake? Back up and restore PostgreSQL in Docker with pg_dump](https://youtu.be/NALZ-UBNaBs) | [`postgres-psql/`](postgres-psql/#video-6-back-up-and-restore-with-pg_dump) |
 
 ### 🔑 SSH, zero to hero
 
@@ -131,6 +132,17 @@ Make from day one: one word to build, test and run a project, and every Makefile
 |---|---|
 | [Makefile for beginners: one word to build, test and run your project](https://youtu.be/paeepMmHOgc) | [`make-first/`](make-first/) |
 | [Makefile:2: \*\*\* missing separator. Stop. Tabs vs spaces, fixed for good](https://youtu.be/RtQKID4FrsM) | [`make-separator/`](make-separator/) |
+| [make: \*\*\* No rule to make target: what it means, and every common cause](https://youtu.be/HDeM8HO3dNs) | [`make-norule/`](make-norule/) |
+| [make: Nothing to be done for 'all'? How make decides what to rebuild](https://youtu.be/wiCJwstvEqI) | [`make-uptodate/`](make-uptodate/) |
+
+### 🐍 Python for DevOps
+
+Python for DevOps from day one: venv and pip, reading JSON and YAML files, and running shell commands, every line run for real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLPClz8nBHkCw)**
+
+| Video | Lab files |
+|---|---|
+| [error: externally-managed-environment? Fix pip with a Python venv (Linux, Mac, Windows)](https://youtu.be/EggcNOnATTw) | [`python-venv/`](python-venv/) |
+| [Python for DevOps: read JSON and YAML files, and run shell commands with subprocess](https://youtu.be/9dFAAthFtnI) | [`python-files/`](python-files/) |
 
 ### 🔴 Jenkins, zero to hero
 

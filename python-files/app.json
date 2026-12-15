@@ -1,0 +1,6 @@
+{
+  "name": "notes",
+  "port": 8080,
+  "debug": false,
+  "servers": ["web1", "web2"]
+}
