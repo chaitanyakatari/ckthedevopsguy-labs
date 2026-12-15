@@ -1,0 +1,7 @@
+---
+keep: |
+  line one
+  line two
+fold: >
+  line one
+  line two

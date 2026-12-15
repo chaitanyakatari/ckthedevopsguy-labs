@@ -74,6 +74,19 @@ Vim from your very first minute: get out, make a real edit, and every beginner m
 | [Vim swap file E325 ATTENTION explained (and E45 readonly, E212 can't open file for writing)](https://youtu.be/X-NbG3je1Gc) | [`vim-swap/`](vim-swap/) |
 | [vimrc for beginners: line numbers, colours and search highlight in Vim, every time](https://youtu.be/Y6_rPLrj3Z4) | [`vim-rc/`](vim-rc/) |
 
+### 🟣 JSON and YAML, zero to hero
+
+JSON and YAML for complete beginners: read any config file, and fix the mistakes everyone makes, every error from a real tool. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLEXpq24IeeY4)**
+
+| Video | Lab files |
+|---|---|
+| [YAML for beginners: the indent that broke my deploy, and how to read any config file](https://youtu.be/xrnxrEqQm9c) | [`yaml-basics/`](yaml-basics/) |
+| [YAML lists vs maps: the dash that changes everything (Kubernetes and Docker Compose)](https://youtu.be/8CuvwOYRj5M) | [`yaml-lists/`](yaml-lists/) |
+| [YAML strings and quotes: when to quote, multi-line text, and values YAML changes behind your back](https://youtu.be/xWZNZsJIFk4) | [`yaml-strings/`](yaml-strings/) |
+| [JSON for beginners: read any API response, and the one comma that breaks it](https://youtu.be/MHKhtVwLFAo) | [`json-basics/`](json-basics/) |
+| [zsh: no matches found with jq? Pull any value out of JSON, the right way](https://youtu.be/qH2-3dCSOaM) | [`jq-basics/`](jq-basics/) |
+| [Edit YAML from the terminal with yq (and why it dropped my quotes)](https://youtu.be/K-e5JUwHhpk) | [`yq-basics/`](yq-basics/) |
+
 ### 🐚 Bash scripting, zero to hero
 
 Bash scripting from an empty file: write a script, run it, and every beginner mistake shown live and fixed. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLHr1qNEwLhJc)**

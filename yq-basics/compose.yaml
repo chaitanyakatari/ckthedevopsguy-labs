@@ -1,0 +1,9 @@
+---
+# my app
+services:
+  web:
+    image: nginx:alpine  # the web server
+    ports:
+      - "8090:80"
+    environment:
+      APP_NAME: notes
