@@ -1,0 +1,3 @@
+# Keep both Makefiles byte for byte: each recipe line starts with a real TAB
+Makefile -text -whitespace
+Makefile.venv -text -whitespace

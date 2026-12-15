@@ -1,0 +1,7 @@
+# app.yaml: settings for the notes app
+name: notes
+port: 8080
+replicas: 3
+env:
+  - name: LOG_LEVEL
+    value: info
