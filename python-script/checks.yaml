@@ -1,0 +1,6 @@
+# checks.yaml: what health_check.py checks
+alert_url: http://localhost:8000/alerts
+disk_max_percent: 90
+urls:
+  - http://localhost:8000/health
+  - http://localhost:8000/servers/web1
