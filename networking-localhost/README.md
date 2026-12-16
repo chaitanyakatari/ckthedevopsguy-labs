@@ -283,4 +283,4 @@ cli
 
 It deletes any container with these names, so only run it on the ones you just made. The images stay downloaded for next time.
 
-Next in the course: names and DNS, how a name becomes an address.
+Next: [What is DNS? How a name becomes an IP, and why /etc/hosts wins (shown with containers)](https://youtu.be/Eio5Z4abfOo), with its commands and outputs in [`../networking-dns/`](../networking-dns/).
