@@ -222,4 +222,4 @@ app3
 
 `-f` removes them even while they're running. It deletes any container with these names, so only run it on the ones you just made. The alpine image stays downloaded for next time.
 
-Next in the course: what a port is, three web servers on one laptop, and "port is already allocated".
+Next: [localhost vs 127.0.0.1 vs 0.0.0.0: why your app works locally but not in Docker](https://youtu.be/EK-KNtR7OcY), with its commands and outputs in [`../networking-localhost/`](../networking-localhost/).
