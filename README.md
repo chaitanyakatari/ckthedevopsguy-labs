@@ -157,6 +157,7 @@ Networking from day one, shown on containers you can see: IP addresses, private 
 |---|---|
 | [Why does my Docker container have a 172.17 IP? IP addresses explained (private vs public)](https://youtu.be/Qwc3RV8d-dk) | [`networking-ip/`](networking-ip/) |
 | [localhost vs 127.0.0.1 vs 0.0.0.0: why your app works locally but not in Docker](https://youtu.be/EK-KNtR7OcY) | [`networking-localhost/`](networking-localhost/) |
+| [What is DNS? How a name becomes an IP, and why /etc/hosts wins (shown with containers)](https://youtu.be/Eio5Z4abfOo) | [`networking-dns/`](networking-dns/) |
 
 ### 🔍 Regex, zero to hero
 
