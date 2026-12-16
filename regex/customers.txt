@@ -1,0 +1,8 @@
+amy    amy.lowe@example.com       555-0142   joined 2025-03-14
+ben    ben_ortiz@example.org      555 0199   joined 2025-07-02
+cara   cara@mail.example.com      5550173    joined 2026-01-20
+dev    dev.patel@example          555-0110   joined 2026-02-09
+eli    eli@example.co.uk          555-0186   joined 2026-04-30
+fay    FAY.GREEN@EXAMPLE.COM      555-0124   joined 2026-06-11
+gus    no email                   555-01     joined 2026-08-05
+hana   hana+shop@example.com      555-0157   joined 2026-11-23
