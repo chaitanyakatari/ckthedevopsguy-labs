@@ -149,6 +149,14 @@ Python for DevOps from day one: venv and pip, reading JSON and YAML files, and r
 | [Python requests for DevOps: status codes, timeouts and retries (503, 404, ConnectionError)](https://youtu.be/Opwi_py1dOs) | [`python-api/`](python-api/) |
 | [Python health check script: send an alert and exit with code 1 (cron, CI, Windows)](https://youtu.be/nWCGmAyuGcA) | [`python-script/`](python-script/) |
 
+### 📡 Networking for DevOps
+
+Networking from day one, shown on containers you can see: IP addresses, private vs public, ports and DNS, every step run for real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLfyzWHQlptGY)**
+
+| Video | Lab files |
+|---|---|
+| [Why does my Docker container have a 172.17 IP? IP addresses explained (private vs public)](https://youtu.be/Qwc3RV8d-dk) | [`networking-ip/`](networking-ip/) |
+
 ### 🔴 Jenkins, zero to hero
 
 Jenkins from scratch for beginners, every step shown live on a real Jenkins. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLdHoDHKVmHmE)**
