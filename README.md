@@ -218,6 +218,14 @@ Docker Compose from one file: a real app, database and web server, every command
 | [Docker Compose environment variables: .env, env_file and environment explained](https://youtu.be/MhuCUXupYzg) | [`docker-compose-env/`](docker-compose-env/) |
 | [depends_on vs healthcheck: make Docker Compose wait for the database](https://youtu.be/GqMhwPy95M0) | [`docker-compose-wait/`](docker-compose-wait/) |
 
+### 🔥 Prometheus and Grafana, zero to hero
+
+Monitoring from zero: Prometheus collects the numbers, Grafana draws them, all running on your laptop with Docker Compose, every step shown live.
+
+| Video | Lab files |
+|---|---|
+| [Prometheus and Grafana for beginners: what they do, running in 10 minutes (Docker Compose)](https://youtu.be/EC7MTr9Loy8) | [`prometheus-first/`](prometheus-first/) |
+
 ### ☸️ Kubernetes errors, fixed live
 
 One Kubernetes error per video, its real causes reproduced on a real cluster and fixed live. **[Watch all 17 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLdj84NbgQpm8)**
