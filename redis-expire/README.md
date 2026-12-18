@@ -135,3 +135,5 @@ A plain `SET` removes the timer. Always.
 2. After 20 seconds: `GET otp` and `TTL otp` (you should see `(nil)` and `-2`).
 3. Catch the trap: `SET cart 3 EX 100`, `SET cart 4`, `TTL cart`. Is it -1?
 4. Fix it with `KEEPTTL`, and check with `TTL`.
+
+Next: [Why your app is slow, and the Redis cache that fixes it](../redis-cache/).
