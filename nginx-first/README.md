@@ -171,3 +171,5 @@ Your `site` folder, `app.py` and `conf.d/` stay on your computer.
 ## Without Docker
 
 Not recorded in the video. On Ubuntu: `sudo apt install nginx` (it starts on its own; `systemctl status nginx`), pages in `/var/www/html`, config in `/etc/nginx`, logs in `/var/log/nginx`. On a Mac: `brew install nginx`, then `brew services start nginx` (port 8080 by default). On Windows, use Docker as in the video.
+
+Next: [Nginx 502 Bad Gateway: every cause, fixed live](../nginx-502/).
