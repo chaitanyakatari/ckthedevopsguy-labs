@@ -259,4 +259,4 @@ big
 
 `docker rm -f` deletes any container with these names, so only run it on the ones you just made. The `clash` network was never made; if yours did get made, `docker network rm clash`. The alpine image stays downloaded for next time.
 
-Next in the course: NAT, why your container can reach the internet but the internet can't reach your container.
+Next: [NAT and port forwarding explained: build a router with Docker and iptables (MASQUERADE, DNAT, -p)](https://youtu.be/bDt34yVdeTk), with its commands and outputs in [`../networking-nat/`](../networking-nat/).
