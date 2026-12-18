@@ -257,6 +257,7 @@ Kubernetes from your first command: pods, Deployments and Services on a real clu
 |---|---|
 | [What is Kubernetes? Pods, Deployments and Services on a real cluster, for beginners](https://youtu.be/gQ5TEMupwCA) | [`kubernetes-first/`](kubernetes-first/) |
 | [Install Kubernetes on your laptop with kind: your first cluster, and localhost:8080 refused fixed](https://youtu.be/KN_nE2V2RSM) | [`kubernetes-kind/`](kubernetes-kind/) |
+| [Pod vs Deployment vs ReplicaSet in Kubernetes: who owns your pods, shown on a real cluster](https://youtu.be/B6ekVSLUNlQ) | [`kubernetes-pods/`](kubernetes-pods/) |
 
 ### ☸️ Kubernetes errors, fixed live
 
