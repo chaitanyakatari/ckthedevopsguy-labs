@@ -248,6 +248,7 @@ Redis from zero: run it in Docker the safe way, then keys, types and expiry, eve
 | [Redis: see every key, count them, delete them (and why KEYS * can stall a server)](https://youtu.be/c7u0nWcc5T0) | [`redis-keys/`](redis-keys/) |
 | [Redis data types in 10 minutes: strings, lists, hashes, sets and sorted sets](https://youtu.be/_1OlNS0Af64) | [`redis-types/`](redis-types/) |
 | [Redis EXPIRE and TTL: keys that delete themselves (TTL -1 vs -2 explained)](https://youtu.be/5Vq8MmFHLrM) | [`redis-expire/`](redis-expire/) |
+| [Why your app is slow, and the Redis cache that fixes it (measured)](https://youtu.be/eMd4PzRUmEI) | [`redis-cache/`](redis-cache/) |
 
 ### ☸️ Kubernetes, zero to hero
 
