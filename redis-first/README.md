@@ -176,3 +176,5 @@ On a normal stop Redis saves a snapshot, so `docker start rd` brings your keys b
 
 - **Windows:** there is no official Redis for Windows. Use Docker Desktop, exactly like this, or WSL. In PowerShell type each command on one line, or end a line with a backtick instead of a backslash. In Git Bash, put `winpty` in front of `docker exec -it`.
 - **Linux:** put `sudo` in front of `docker`, or add yourself to the `docker` group. If Redis is already installed, stop it first so port 6379 is free: `sudo systemctl stop redis-server` (on Fedora the service is called `redis`).
+
+Next: [every key in Redis: see, count, delete](../redis-keys/).
