@@ -87,3 +87,5 @@ rm -rf ignore-site
 ```
 
 This deletes the practice files and their whole history (`.git` included). The `.env` in it only ever held fake keys.
+
+Next: [warning: LF will be replaced by CRLF (Git line endings)](../git-line-endings/).
