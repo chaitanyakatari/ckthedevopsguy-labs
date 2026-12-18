@@ -226,6 +226,14 @@ Monitoring from zero: Prometheus collects the numbers, Grafana draws them, all r
 |---|---|
 | [Prometheus and Grafana for beginners: what they do, running in 10 minutes (Docker Compose)](https://youtu.be/EC7MTr9Loy8) | [`prometheus-first/`](prometheus-first/) |
 
+### ☸️ Kubernetes, zero to hero
+
+Kubernetes from your first command: pods, Deployments and Services on a real cluster, every kubectl command typed live. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLKmsqjTqfT5Q)**
+
+| Video | Lab files |
+|---|---|
+| [What is Kubernetes? Pods, Deployments and Services on a real cluster, for beginners](https://youtu.be/gQ5TEMupwCA) | [`kubernetes-first/`](kubernetes-first/) |
+
 ### ☸️ Kubernetes errors, fixed live
 
 One Kubernetes error per video, its real causes reproduced on a real cluster and fixed live. **[Watch all 17 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLdj84NbgQpm8)**
