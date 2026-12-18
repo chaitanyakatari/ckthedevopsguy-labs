@@ -1,0 +1,4 @@
+
+  - job_name: app
+    static_configs:
+      - targets: ["stuck-app:8080"]
