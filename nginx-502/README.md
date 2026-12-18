@@ -123,7 +123,13 @@ To get there: set `proxy_pass http://localhost:3000;` and restart Nginx.
 
 ```
 $ curl localhost:8095
-(the same 502 page)
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx/1.31.2</center>
+</body>
+</html>
 $ docker logs --tail 5 nginx
 2026/12/18 17:13:22 [error] 29#29: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 192.168.65.1, server: , request: "GET / HTTP/1.1", upstream: "http://[::1]:3000/", host: "localhost:8095"
 2026/12/18 17:13:22 [warn] 29#29: *1 upstream server temporarily disabled while connecting to upstream, client: 192.168.65.1, server: , request: "GET / HTTP/1.1", upstream: "http://[::1]:3000/", host: "localhost:8095"
@@ -174,7 +180,13 @@ Right container, right port, still refused: the app only accepts connections fro
 
 ```
 $ curl localhost:8095/crash
-(the same 502 page)
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx/1.31.2</center>
+</body>
+</html>
 $ docker logs --tail 2 nginx
 2026/12/18 17:21:13 [error] 28#28: *1 upstream prematurely closed connection while reading response header from upstream, client: 192.168.65.1, server: , request: "GET /crash HTTP/1.1", upstream: "http://172.28.0.2:3000/crash", host: "localhost:8095"
 192.168.65.1 - - [18/Dec/2026:17:21:13 +0000] "GET /crash HTTP/1.1" 502 157 "-" "curl/8.7.1" "-"
