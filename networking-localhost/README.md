@@ -1,6 +1,6 @@
 # localhost vs 127.0.0.1 vs 0.0.0.0: every command from the video, with the real outputs
 
-For the video [localhost vs 127.0.0.1 vs 0.0.0.0: why your app works locally but not in Docker](https://youtu.be/EK-KNtR7OcY) (Networking for DevOps). Before this one: [IP addresses explained](https://youtu.be/Qwc3RV8d-dk), folder [`../networking-ip/`](../networking-ip/).
+For the video [localhost vs 127.0.0.1 vs 0.0.0.0: why your app works locally but not in Docker](https://youtu.be/EK-KNtR7OcY) (Networking for DevOps). Before this one: [Port already in use? What a port really is](https://youtu.be/_UEfls9Ifz8), folder [`../networking-port/`](../networking-port/).
 
 A small web app runs in a container. From inside the container it answers `200 OK`. The port is published, yet `curl` from the laptop says `Connection reset by peer`. The cause is one address: the app listens on `127.0.0.1`, and inside a container that is the container's own loopback. The video starts the app on `127.0.0.1`, shows it working inside and failing from the laptop, reads `netstat` to see who listens where, proves every container has its own localhost, then starts the same app on `0.0.0.0` and gets `200 OK`. Then `/etc/hosts`, and why `localhost` can mean `::1`.
 
