@@ -172,6 +172,8 @@ Regular expressions from day one, on a real Linux terminal with grep: find, matc
 | [Regex for beginners: find anything in any file with grep](https://youtu.be/awL9LntMaY0) | [`regex/`](regex/#video-1-your-first-regex-with-grep) |
 | [grep -E for beginners: extract emails, dates, phone numbers and IP addresses with regex](https://youtu.be/0PuxGEpoNxk) | [`regex/`](regex/#video-2-extract-data-with-grep--e) |
 | [grep OR, groups and NOT: match this or that, whole words, and lines that don't contain a word](https://youtu.be/Hye93cxhUpA) | [`regex/`](regex/#video-3-or-groups-and-not) |
+| [sed for beginners: find and replace, delete lines, and capture groups (sed s///g, -n p, \1, -i)](https://youtu.be/H-n8BMIabGc) | [`regex/`](regex/#video-4-find-and-replace-with-sed) |
+| [sed -i "invalid command code" and grep -P "invalid option -- P" on a Mac: Mac vs Linux regex, fixed](https://youtu.be/25QOo9y0cRQ) | [`regex/`](regex/#video-5-mac-vs-linux-regex-errors) |
 
 ### 🔴 Jenkins, zero to hero
 
