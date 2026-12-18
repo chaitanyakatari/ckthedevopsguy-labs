@@ -195,4 +195,4 @@ Every kubectl command here is the same on all three. The one difference: `| head
 kubectl delete deployment web
 ```
 
-Next: Services, ClusterIP vs NodePort vs LoadBalancer (coming soon).
+Next: [ClusterIP vs NodePort vs LoadBalancer in Kubernetes](../kubernetes-services/).
