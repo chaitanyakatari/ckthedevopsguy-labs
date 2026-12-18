@@ -72,8 +72,17 @@ The only change in `app_ttl.py`:
 
 ```
 $ docker exec rdcacheapp diff app.py app_ttl.py
+--- app.py
++++ app_ttl.py
+@@ -13,7 +13,7 @@
+     if price is not None:
+         return price + " (from Redis)"
+     price = from_database()
 -    r.set("price", price)
 +    r.set("price", price, ex=60)
+     return price + " (from the database)"
+
+ start = time.time()
 ```
 
 With `DEL price` done first, `app_ttl.py` caches the price for 60 seconds:
@@ -105,3 +114,5 @@ Clean up:
 docker rm -f rdcache rdcacheapp
 docker network rm rdcachenet
 ```
+
+Next: [Where did my Redis data go? Docker volumes, RDB, AOF and the MISCONF error](../redis-persist/).
