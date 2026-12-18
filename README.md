@@ -225,6 +225,7 @@ Monitoring from zero: Prometheus collects the numbers, Grafana draws them, all r
 | Video | Lab files |
 |---|---|
 | [Prometheus and Grafana for beginners: what they do, running in 10 minutes (Docker Compose)](https://youtu.be/EC7MTr9Loy8) | [`prometheus-first/`](prometheus-first/) |
+| [Prometheus target DOWN? connection refused, no such host, context deadline exceeded: fixed live](https://youtu.be/r8Hid5FsQAk) | [`prometheus-scrape/`](prometheus-scrape/) |
 
 ### 🟩 Nginx, zero to hero
 

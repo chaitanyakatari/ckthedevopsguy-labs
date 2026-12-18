@@ -46,3 +46,5 @@ Query to type in Prometheus and in Grafana Explore (Code): `node_load1`
 `docker compose down` keeps the downloaded images, but the next `up` starts fresh: Grafana is new again (admin/admin, no data source) and the graph starts empty. To also delete Prometheus's old stored data: `docker compose down -v`.
 
 On Docker Desktop (Mac, Windows), node exporter measures Docker's small Linux machine, not your whole laptop. On a Linux server, run node exporter as a normal program, or see the [node exporter README](https://github.com/prometheus/node_exporter#docker) for the Docker settings that let it see the whole host.
+
+Next: [how Prometheus scrapes, and a target that's DOWN](../prometheus-scrape/).
