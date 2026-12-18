@@ -1,0 +1,4 @@
+
+  stuck-app:
+    image: alpine:3.22
+    command: nc -lk -p 8080 -e sleep 3600
