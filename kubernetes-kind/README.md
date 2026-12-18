@@ -145,3 +145,5 @@ This frees the memory and CPU the node container was using.
 | `kubectl config use-context <name>` | switch cluster |
 | `kubectl cluster-info` | where the cluster runs |
 | `kind delete cluster --name ck-kb-first` | delete it |
+
+Next: [Pod vs Deployment vs ReplicaSet](../kubernetes-pods/).
