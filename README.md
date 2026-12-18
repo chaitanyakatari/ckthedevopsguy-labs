@@ -226,6 +226,14 @@ Monitoring from zero: Prometheus collects the numbers, Grafana draws them, all r
 |---|---|
 | [Prometheus and Grafana for beginners: what they do, running in 10 minutes (Docker Compose)](https://youtu.be/EC7MTr9Loy8) | [`prometheus-first/`](prometheus-first/) |
 
+### 🟩 Nginx, zero to hero
+
+Nginx from zero: a web server and a reverse proxy in real containers, every command and every error real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLB8rV0GJ_l_g)**
+
+| Video | Lab files |
+|---|---|
+| [What is Nginx? Web server vs reverse proxy, explained with a real container](https://youtu.be/ZW3tAb31V0U) | [`nginx-first/`](nginx-first/) |
+
 ### ☸️ Kubernetes, zero to hero
 
 Kubernetes from your first command: pods, Deployments and Services on a real cluster, every kubectl command typed live. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLKmsqjTqfT5Q)**
