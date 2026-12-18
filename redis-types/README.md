@@ -167,3 +167,5 @@ k = key, v = value, f = field, m = member.
 2. A to-do queue: `LPUSH` three tasks, `RPOP` the oldest.
 3. Yourself as a hash: `HSET me name ... city ...`
 4. Your top 3 films: `ZADD films 9 "The Matrix"` (score = your rating). Names with spaces need quotes.
+
+Next: [Redis EXPIRE and TTL: keys that delete themselves](../redis-expire/).
