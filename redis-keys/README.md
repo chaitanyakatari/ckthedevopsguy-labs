@@ -219,3 +219,5 @@ One Redis has 16 databases by default, numbered 0 to 15. The prompt shows `[1]` 
 2. `GET queue`: see WRONGTYPE, then `TYPE queue`.
 3. `SELECT 2`, `SET mine yes`, `SELECT 0`, `INFO keyspace`.
 4. `DEL user:1`, `FLUSHDB`, then `INFO keyspace`: db2 is still there.
+
+Next: [Redis data types: strings, lists, hashes, sets and sorted sets](../redis-types/).
