@@ -174,6 +174,7 @@ Regular expressions from day one, on a real Linux terminal with grep: find, matc
 | [grep OR, groups and NOT: match this or that, whole words, and lines that don't contain a word](https://youtu.be/Hye93cxhUpA) | [`regex/`](regex/#video-3-or-groups-and-not) |
 | [sed for beginners: find and replace, delete lines, and capture groups (sed s///g, -n p, \1, -i)](https://youtu.be/H-n8BMIabGc) | [`regex/`](regex/#video-4-find-and-replace-with-sed) |
 | [sed -i "invalid command code" and grep -P "invalid option -- P" on a Mac: Mac vs Linux regex, fixed](https://youtu.be/25QOo9y0cRQ) | [`regex/`](regex/#video-5-mac-vs-linux-regex-errors) |
+| [Greedy vs lazy regex: why .* matches too much and how to stop at the first match (\K, lookahead)](https://youtu.be/8YTE5pTGtPI) | [`regex/`](regex/#video-6-greedy-vs-lazy) |
 
 ### 🔴 Jenkins, zero to hero
 
