@@ -47,6 +47,7 @@ Git from day one, every command run for real: commits, undo, and the mistakes ev
 | [Git detached HEAD explained: how you got there, and how to get your commits back](https://youtu.be/eOPRkDH6SRc) | [`git-detached/`](git-detached/) |
 | [git push rejected (non-fast-forward)? The word in brackets tells you why: 5 causes, fixed live](https://youtu.be/wERxdqBJtF0) | [`git-pushrefs/`](git-pushrefs/) |
 | [.gitignore not working? The file is already tracked: git rm --cached](https://youtu.be/mmYQy-HwNac) | [`git-ignore/`](git-ignore/) |
+| [warning: LF will be replaced by CRLF: what it means, and how to fix it for good (Git line endings)](https://youtu.be/oqDzv7zIpJQ) | [`git-line-endings/`](git-line-endings/) |
 | [Git and GitHub full course for beginners: 4 hours, first commit to pull requests, all run live](https://youtu.be/mGFCq0g_Ltk) | the full course, 13 parts in one video (4:08:18): [`git-full-course/`](git-full-course/), with the [cheat sheet PDF](git-full-course/gtfull-cheatsheet.pdf) |
 
 ### 🐘 PostgreSQL, zero to hero

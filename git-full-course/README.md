@@ -48,3 +48,4 @@ You build Lunchbox, a small project, with a teammate. Every command runs for rea
 - GitHub tokens: https://github.com/settings/tokens
 - GitHub CLI: https://cli.github.com
 - SSH keys for GitHub: [the video](https://youtu.be/-5xqrNS_WJc), lab [`git-ssh/`](../git-ssh/)
+- Line endings, "LF will be replaced by CRLF": [the video](https://youtu.be/oqDzv7zIpJQ), lab [`git-line-endings/`](../git-line-endings/)
