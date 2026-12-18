@@ -157,6 +157,7 @@ Networking from day one, shown on containers you can see: IP addresses, private 
 | Video | Lab files |
 |---|---|
 | [Why does my Docker container have a 172.17 IP? IP addresses explained (private vs public)](https://youtu.be/Qwc3RV8d-dk) | [`networking-ip/`](networking-ip/) |
+| [Port already in use? What a port really is, shown with 3 web servers on one laptop](https://youtu.be/_UEfls9Ifz8) | [`networking-port/`](networking-port/) |
 | [localhost vs 127.0.0.1 vs 0.0.0.0: why your app works locally but not in Docker](https://youtu.be/EK-KNtR7OcY) | [`networking-localhost/`](networking-localhost/) |
 | [What is DNS? How a name becomes an IP, and why /etc/hosts wins (shown with containers)](https://youtu.be/Eio5Z4abfOo) | [`networking-dns/`](networking-dns/) |
 | [CIDR /24 vs /16 and 0.0.0.0/0, explained with Docker networks (what a subnet is)](https://youtu.be/9oHtij_uHcU) | [`networking-subnet/`](networking-subnet/) |

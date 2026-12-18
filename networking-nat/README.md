@@ -300,4 +300,4 @@ internet
 
 `docker rm -f` deletes any container with these names, so only run it on the ones you just made. The images stay downloaded for next time.
 
-That's the whole Networking for DevOps course: IP addresses, localhost and `0.0.0.0`, DNS, subnets, and NAT and firewalls. [The playlist](https://www.youtube.com/playlist?list=PLfyzWHQlptGY) has every video in order.
+That's the whole Networking for DevOps course: IP addresses, ports, localhost and `0.0.0.0`, DNS, subnets, and NAT and firewalls. [The playlist](https://www.youtube.com/playlist?list=PLfyzWHQlptGY) has every video in order.
