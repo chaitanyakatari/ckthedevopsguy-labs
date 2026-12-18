@@ -1,26 +1,10 @@
 # CIDR /24 vs /16 and 0.0.0.0/0: every command from the video, with the real outputs
 
-For the video [CIDR /24 vs /16 and 0.0.0.0/0, explained with Docker networks (what a subnet is)](https://youtu.be/Djr6YVK1LoY) (Networking for DevOps). Before this one: [What is DNS?](https://youtu.be/Eio5Z4abfOo), folder [`../networking-dns/`](../networking-dns/). The basics of an IP address: [`../networking-ip/`](../networking-ip/).
+For the video [CIDR /24 vs /16 and 0.0.0.0/0, explained with Docker networks (what a subnet is)](https://youtu.be/9oHtij_uHcU) (Networking for DevOps). Before this one: [What is DNS?](https://youtu.be/Eio5Z4abfOo), folder [`../networking-dns/`](../networking-dns/). The basics of an IP address: [`../networking-ip/`](../networking-ip/).
 
 What does the `/24` in `10.20.0.0/24` mean? The video makes a Docker network with exactly that subnet and reads the address a container gets: `10.20.0.2/24`. Then it counts what fits in a `/24`, makes a `/16` next to it, and shows why the smaller number after the slash is the bigger network. The two networks can't talk until one container joins both. Then the error you'll meet for real, `Pool overlaps`, the subnet mask way of writing the same thing, and `0.0.0.0/0`.
 
 Recorded on a Mac with Docker Desktop (Docker 29) and `alpine`. The outputs below come from running these lines in throwaway containers on Docker 29.9.3. Your IDs and the interface numbers (`11:`, `@if304`) will differ. Nothing was run on Windows.
-
-## Read this first: name the containers aa and bb
-
-The video types `--name a` and `--name b`. On Docker 29.9.3, a one-letter name is refused:
-
-```bash
-docker run -d --name a --network small alpine sleep infinity
-```
-
-```
-docker: Error response from daemon: invalid container name (a): name must be at least 2 characters
-
-Run 'docker run --help' for more information
-```
-
-So this folder uses `aa` and `bb`. Everything else is the same as the video. **Don't run the video's `docker exec a ...` or `docker rm -f a b` lines** if `a` and `b` were never created: Docker then treats `a` as the start of a container ID. On a busy machine you get `multiple IDs found with provided prefix: a`, and if exactly one container's ID starts with `a`, the command runs on that container, and `rm -f` deletes it.
 
 No files to download: everything runs in throwaway containers.
 
@@ -30,7 +14,7 @@ No files to download: everything runs in throwaway containers.
 - `failed to connect to the docker API` or `Cannot connect to the Docker daemon`? Start Docker Desktop and wait till it says it's running. On Linux: `sudo systemctl start docker`.
 - Linux says `permission denied`? Put `sudo` in front.
 - **One terminal**: Terminal on a Mac or Linux, PowerShell on Windows. Every command is the same on all three: `ip` and `ping` run inside the container.
-- The networks are `small` and `big`, the containers `aa` and `bb`. Already have things with those names (`already in use`, `already exists`)? Pick other names, at least two characters, and type them everywhere.
+- The networks are `small` and `big`, the containers `aa` and `bb`. Already have things with those names (`already in use`, `already exists`)? Pick other names (Docker needs two characters or more) and type them everywhere.
 - The ranges are `10.20` and `10.30`. `Pool overlaps` on the very first network? Another Docker network on your computer already uses them: swap in `10.50` and `10.60` everywhere.
 
 ## An address is 32 bits
@@ -225,8 +209,6 @@ Error response from daemon: invalid pool request: Pool overlaps with other one o
 
 | You see | Why | Fix |
 |---|---|---|
-| `invalid container name (a): name must be at least 2 characters` | Docker 29 refuses one-letter names | `aa` and `bb` (or any names of 2+ characters) |
-| `multiple IDs found with provided prefix: a` | `a` doesn't exist, so Docker reads it as an ID prefix | create the container first; never `rm -f` a name you didn't create |
 | `invalid subnet 10.20.0.5/24: it should be 10.20.0.0/24` | a range is written with its first address | end it in `.0` |
 | `Pool overlaps with other one on this address space` | the range is already used by another Docker network | pick a range nothing else uses (`10.50`, `10.60`) |
 | `100% packet loss` between two networks | Docker keeps networks apart | `docker network connect` the container to both |
