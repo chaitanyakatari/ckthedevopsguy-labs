@@ -4,7 +4,7 @@ For the video [What is Kubernetes? Pods, Deployments and Services on a real clus
 
 No files to download: this lesson is kubectl commands only. Below is every command from the video with the output it printed. Pod names (the random part after `web-`), ages and the Service address are different on every cluster.
 
-Recorded on a Mac against a throwaway [kind](https://kind.sigs.k8s.io/) cluster (Kubernetes v1.37.0, one node). Setting up kind and kubectl on a Mac, Windows or Linux is the next video. The kubectl commands are the same on all three.
+Recorded on a Mac against a throwaway [kind](https://kind.sigs.k8s.io/) cluster (Kubernetes v1.37.0, one node). Setting up kind and kubectl on a Mac, Windows or Linux is [the next video](../kubernetes-kind/). The kubectl commands are the same on all three.
 
 ## The words
 
