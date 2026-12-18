@@ -292,4 +292,4 @@ shop
 
 `docker rm -f` deletes any container with these names, so only run it on the ones you just made. The `--rm` containers from the curl and ping steps already deleted themselves. The images stay downloaded for next time.
 
-Next: [CIDR /24 vs /16 and 0.0.0.0/0, explained with Docker networks (what a subnet is)](https://youtu.be/Djr6YVK1LoY), with its commands and outputs in [`../networking-subnet/`](../networking-subnet/).
+Next: [CIDR /24 vs /16 and 0.0.0.0/0, explained with Docker networks (what a subnet is)](https://youtu.be/9oHtij_uHcU), with its commands and outputs in [`../networking-subnet/`](../networking-subnet/).
