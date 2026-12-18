@@ -171,6 +171,7 @@ Regular expressions from day one, on a real Linux terminal with grep: find, matc
 |---|---|
 | [Regex for beginners: find anything in any file with grep](https://youtu.be/awL9LntMaY0) | [`regex/`](regex/#video-1-your-first-regex-with-grep) |
 | [grep -E for beginners: extract emails, dates, phone numbers and IP addresses with regex](https://youtu.be/0PuxGEpoNxk) | [`regex/`](regex/#video-2-extract-data-with-grep--e) |
+| [grep OR, groups and NOT: match this or that, whole words, and lines that don't contain a word](https://youtu.be/Hye93cxhUpA) | [`regex/`](regex/#video-3-or-groups-and-not) |
 
 ### 🔴 Jenkins, zero to hero
 
