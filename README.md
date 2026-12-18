@@ -220,7 +220,7 @@ Docker Compose from one file: a real app, database and web server, every command
 
 ### 🔥 Prometheus and Grafana, zero to hero
 
-Monitoring from zero: Prometheus collects the numbers, Grafana draws them, all running on your laptop with Docker Compose, every step shown live.
+Monitoring from zero: Prometheus collects the numbers, Grafana draws them, all running on your laptop with Docker Compose, every step shown live. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLfphyIH3yrac)**
 
 | Video | Lab files |
 |---|---|
