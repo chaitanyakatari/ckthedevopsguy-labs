@@ -1,0 +1,9 @@
+sku   item                 qty   price
+P101  fern (small)          12    8.00
+P102  moss                  40    3.20
+P103  moss ball             25    5.75
+P104  mossy rock             6   19.99
+P105  cactus                 0    7.50
+P106  catnip                18    4.10
+P107  cat palm               3   24.90
+P108  snake plant (large)    9   15.00
