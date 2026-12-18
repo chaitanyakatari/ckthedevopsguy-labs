@@ -234,6 +234,14 @@ Nginx from zero: a web server and a reverse proxy in real containers, every comm
 |---|---|
 | [What is Nginx? Web server vs reverse proxy, explained with a real container](https://youtu.be/ZW3tAb31V0U) | [`nginx-first/`](nginx-first/) |
 
+### 🟥 Redis, zero to hero
+
+Redis from zero: run it in Docker the safe way, then keys, types and expiry, every command and every error real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLYfERCSxRl2I)**
+
+| Video | Lab files |
+|---|---|
+| [Could not connect to Redis at 127.0.0.1:6379? Run Redis in Docker, the right way](https://youtu.be/dlT6KEOFhvk) | [`redis-first/`](redis-first/) |
+
 ### ☸️ Kubernetes, zero to hero
 
 Kubernetes from your first command: pods, Deployments and Services on a real cluster, every kubectl command typed live. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLKmsqjTqfT5Q)**
