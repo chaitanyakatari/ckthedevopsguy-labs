@@ -7,12 +7,13 @@ For the course **Regex, zero to hero** ([playlist](https://www.youtube.com/playl
 3. [grep OR, groups and NOT: match this or that, whole words, and lines that don't contain a word](https://youtu.be/Hye93cxhUpA): [steps](#video-3-or-groups-and-not)
 4. [sed for beginners: find and replace, delete lines, and capture groups (sed s///g, -n p, \1, -i)](https://youtu.be/H-n8BMIabGc): [steps](#video-4-find-and-replace-with-sed)
 5. [sed -i "invalid command code" and grep -P "invalid option -- P" on a Mac: Mac vs Linux regex, fixed](https://youtu.be/25QOo9y0cRQ): [steps](#video-5-mac-vs-linux-regex-errors)
+6. [Greedy vs lazy regex: why .* matches too much and how to stop at the first match (\K, lookahead)](https://youtu.be/8YTE5pTGtPI): [steps](#video-6-greedy-vs-lazy)
 
 Files, all made up (a small plant shop's data, nobody real):
 
 | File | Used in | What's in it |
 |---|---|---|
-| [`orders.log`](orders.log) | videos 1 to 5 | 22 lines of a shop's order log: date, time, level, order, user, total, status |
+| [`orders.log`](orders.log) | videos 1 to 6 | 22 lines of a shop's order log: date, time, level, order, user, total, status |
 | [`customers.txt`](customers.txt) | videos 2, 4 and 5 | 8 customers: name, email, phone number, join date, in messy shapes on purpose |
 | [`visits.log`](visits.log) | videos 2, 3 and 4 | 10 lines of a web server's access log. The IP addresses come from the ranges kept for documentation (192.0.2.x, 198.51.100.x, 203.0.113.x), so they belong to nobody |
 | [`stock.txt`](stock.txt) | video 3 | 8 products: sku, item, quantity, price. Some names are inside others (moss, mossy; cat, catnip) and two have round brackets, on purpose |
@@ -1065,6 +1066,160 @@ On Linux the video ran `grep -E '\d+' customers.txt` without `-o`: every line is
 | `\d` matches the letter d | GNU `grep -E` | `[0-9]` |
 | `illegal option -- -` | Mac sed | no `--version`, no long options |
 
+## Video 6: greedy vs lazy
+
+[Greedy vs lazy regex: why .* matches too much and how to stop at the first match (\K, lookahead)](https://youtu.be/8YTE5pTGtPI) (4:37). One grep command prints just the amounts of the failed orders. The video teaches why `.*` takes as much as it can, `.*?` with `grep -P`, `[^ ]*` that works in every grep and sed, `\K`, lookbehind and lookahead. It uses `orders.log`, with GNU grep 3.11 and GNU sed 4.9 (`-P` needs GNU grep).
+
+### The goal: just the money from failed orders
+
+```bash
+grep -oP 'total=\K[0-9.]+(?= status=failed)' orders.log
+```
+
+```
+56.00
+105.00
+12.50
+17.80
+```
+
+Not the lines, only the amounts. Every piece of it is explained below.
+
+### Greedy: .* takes as much as it can
+
+```bash
+grep -o 'order=.* ' orders.log | head -3
+```
+
+```
+order=12301 user=amy total=8.00 
+order=12302 user=ben total=24.90 
+order=12303 user=cara total=12.50 
+```
+
+The goal was just the order number, up to the first space. But `.*` is greedy: it takes as much as it can and still lets the space match, so it runs to the last space on the line, the one just before `status`.
+
+### Lazy: .*? with grep -P
+
+```bash
+grep -oP 'order=.*? ' orders.log | head -3
+```
+
+```
+order=12301 
+order=12302 
+order=12303 
+```
+
+`.*?` is lazy: as little as it can. It stops at the first space. Lazy needs `-P` (Perl-style patterns, video 5).
+
+```bash
+grep -oE 'order=.*? ' orders.log | head -3
+```
+
+```
+order=12301 user=amy total=8.00 
+order=12302 user=ben total=24.90 
+order=12303 user=cara total=12.50 
+```
+
+The mistake: with GNU `grep -E`, `?` only means "maybe" (video 2), so `.*?` is still greedy.
+
+### Works everywhere: [^ ]*
+
+```bash
+grep -o 'order=[^ ]*' orders.log | head -3
+```
+
+```
+order=12301
+order=12302
+order=12303
+```
+
+`[^ ]*` means any number of characters that aren't a space (`^` at the start of square brackets means not, video 1). It can't run past a space, so no lazy is needed. It works in every grep and every sed, Mac included.
+
+sed has no lazy at all:
+
+```bash
+sed -E 's/user=.*? /user=hidden /' orders.log | head -2
+```
+
+```
+2026-12-01 09:02:11 INFO order=12301 user=hidden status=paid
+2026-12-01 09:15:42 INFO order=12302 user=hidden status=paid
+```
+
+Greedy again: the total went too. Anything but a space fixes it:
+
+```bash
+sed -E 's/user=[^ ]* /user=hidden /' orders.log | head -2
+```
+
+```
+2026-12-01 09:02:11 INFO order=12301 user=hidden total=8.00 status=paid
+2026-12-01 09:15:42 INFO order=12302 user=hidden total=24.90 status=paid
+```
+
+### \K: keep only the part you want
+
+```bash
+grep -oP 'total=\K[0-9.]+' orders.log | head -3
+```
+
+```
+8.00
+24.90
+12.50
+```
+
+`total=` must match, but `\K` drops everything matched before it from the output. `-P` only.
+
+### Look behind and look ahead
+
+```bash
+grep -oP '(?<=user=)[a-z]+' orders.log | sort | uniq -c | sort -rn | head -2
+```
+
+```
+      4 amy
+      3 ben
+```
+
+`(?<=user=)` is a lookbehind: it checks that `user=` comes just before, and isn't printed.
+
+```bash
+grep -oP 'total=\K[0-9.]+(?= status=failed)' orders.log
+```
+
+```
+56.00
+105.00
+12.50
+17.80
+```
+
+`(?= status=failed)` is a lookahead: it checks what comes just after, and isn't printed either. So: after `total=`, the number, only when ` status=failed` follows.
+
+### Cheat sheet: greedy vs lazy
+
+| What | Pattern |
+|---|---|
+| greedy: as much as it can | `.*` |
+| lazy: as little as it can (use `grep -P`) | `.*?` |
+| up to the next space, everywhere | `[^ ]*` |
+| print only what comes after | `\K` |
+| must come before / after, not printed | `(?<=...)`  `(?=...)` |
+
+### Beginner mistakes (video 6)
+
+| You see | Why | Fix |
+|---|---|---|
+| `.*` grabbed half the line | `.*` is greedy | `[^ ]*`, or `.*?` with `grep -P` |
+| `.*?` with `grep -E` or `sed -E` is still greedy (Linux) | there `?` just means maybe | `[^ ]*` |
+| `grep: invalid option -- P` (Mac) | the Mac's grep has no `-P` | `[^ ]*`, or `brew install grep` and `ggrep -P` |
+| `\K` with `grep -E` prints nothing | `\K` is `-P` only | `grep -oP` |
+
 ## On a Mac, Windows and Linux
 
 | | Mac | Windows | Linux |
@@ -1080,9 +1235,11 @@ On Linux the video ran `grep -E '\d+' customers.txt` without `-o`: every line is
 | `sed -i` | needs an ending: `-i.bak` (or `-i ''`), see video 5 | WSL: as on Linux | `-i` alone works; `-i.bak` works on both |
 | the sed slash mistake | `bad flag in substitute command` | WSL: as on Linux | ``unknown option to `s'`` |
 | `grep -P` | `invalid option -- P`: use `-E` and `[0-9]` | WSL: as on Linux | works |
+| `.*?` lazy | `grep -E`: lazy; `sed -E`: an error | WSL: as on Linux | `grep -P` only; `grep -E` and `sed -E`: still greedy |
+| `\K`, lookbehind, lookahead | need `-P`: `brew install grep`, then `ggrep -P` | WSL: as on Linux | `grep -P` |
 | PowerShell's `Select-String` | | takes the same patterns, but ignores case by default and has no `-o` or `-c`: use WSL or Git Bash for this course | |
 | making the practice files | any editor | inside WSL or Git Bash, not Notepad | any editor |
 
 Not sure which grep you have? Run `grep --version`: on Linux and WSL the first line says GNU grep.
 
-Next in the course: greedy vs lazy.
+That's the whole course: six videos, from your first grep to lookahead.
