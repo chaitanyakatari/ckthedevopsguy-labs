@@ -1,0 +1,4 @@
+.PHONY: home
+home:
+	echo $HOME
+	echo $$HOME
