@@ -1,0 +1,4 @@
+dist/notes.tgz: app.py utils.py
+	mkdir -p dist
+	tar -czf $@ $^
+	@echo built $@
