@@ -318,6 +318,14 @@ One Terraform error per video, its real causes reproduced and fixed live. **[Wat
 | [Terraform Invalid for_each argument / Invalid count: 9 Causes (Live)](https://youtu.be/Bv4gVysU9J8) | [`terraform-invalidforeach/`](terraform-invalidforeach/) |
 | [Terraform Error acquiring the state lock: 7 Causes and Fixes (Live)](https://youtu.be/gZGaUoDeQzo) | [`terraform-statelock/`](terraform-statelock/) |
 
+### ⎈ Helm, zero to hero
+
+Helm from day one: install a whole app on Kubernetes with one command, then charts, versions and releases, every command run for real on a kind cluster. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLSEVImkXRW8o)**
+
+| Video | Lab files |
+|---|---|
+| [What is Helm? Install a whole app on Kubernetes with one command (Helm 4, for beginners)](https://youtu.be/mFhOKe6JGnA) | [`helm-what/`](helm-what/) |
+
 ### ⎈ Helm, hands-on
 
 Helm from the ground up, each concept shown live on a real Kubernetes cluster.
