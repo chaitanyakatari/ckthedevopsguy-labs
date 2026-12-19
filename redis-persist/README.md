@@ -190,4 +190,4 @@ Don't "fix" MISCONF with `stop-writes-on-bgsave-error no`: writes come back, but
 
 Clean up at the end the same way as step 0.
 
-That's the whole course: Docker, keys, data types, expiry, a cache, and data that survives. Every lesson is in the [playlist](https://www.youtube.com/playlist?list=PLYfERCSxRl2I).
+That's the whole course: Docker, keys, data types, expiry, a cache, and data that survives. Every lesson is in the [playlist](https://www.youtube.com/playlist?list=PLYfERCSxRl2I). All six in one video: [the full course](https://youtu.be/_NZQQA987tc), with start times in [`redis-full-course/`](../redis-full-course/).
