@@ -108,4 +108,4 @@ Same on Mac, Windows (PowerShell) and Linux.
 | ready-made | grafana.com/grafana/dashboards; Node Exporter Full is 1860 |
 | keep dashboards | `docker compose stop`, not `down` |
 
-Next: alerts (coming soon).
+Next: [Prometheus alerts for beginners](../prometheus-alerts/).
