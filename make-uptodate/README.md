@@ -162,3 +162,5 @@ rm -rf .venv dist     # careful: rm -rf deletes without asking
 cd ..
 rm -r notes           # only if you're done with the project
 ```
+
+Next: [What is .PHONY?](../make-phony/)
