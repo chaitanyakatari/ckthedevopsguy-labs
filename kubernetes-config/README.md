@@ -226,4 +226,4 @@ The kubectl commands and YAML files are the same everywhere. In PowerShell:
 
 If a pod still says CreateContainerConfigError: [CreateContainerConfigError, 7 causes fixed live](https://youtu.be/bpZgjtk2178).
 
-Next: Kubernetes, zero to hero: the full project (coming soon).
+Next: [the full course](../kubernetes-full-course/), all six lessons in one video (50:51).
