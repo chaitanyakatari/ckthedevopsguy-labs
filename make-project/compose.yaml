@@ -1,0 +1,7 @@
+name: ck-mk-project
+services:
+  web:
+    image: ck-mk-project
+    init: true
+    ports:
+      - "8080:8000"
