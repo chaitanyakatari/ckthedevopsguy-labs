@@ -104,7 +104,7 @@ JSON and YAML for complete beginners: read any config file, and fix the mistakes
 
 ### 🌐 curl and HTTP, zero to hero
 
-curl and HTTP from your terminal: talk to an API and read what it says back, every status code and curl error shown live. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLY68K8Xklyg8)**
+curl and HTTP from your terminal: talk to an API and read what it says back, every status code and curl error shown live. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLY68K8Xklyg8)** **Full course: 55 min: [watch ▶](https://youtu.be/bFNBDj7lpjA)**, guide in [`http-curl/`](http-curl/#the-full-course-all-six-lessons-in-one-video)
 
 | Video | Lab files |
 |---|---|
