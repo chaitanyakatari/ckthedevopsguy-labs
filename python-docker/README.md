@@ -228,3 +228,5 @@ web2
 | never | name your script `docker.py` or `kubernetes.py` |
 
 Before this: [`../python-script/`](../python-script/), a Python health check script.
+
+All five lessons in one video: [the full course](https://youtu.be/DsKXvhwyNqo), with start times in [`python-full-course/`](../python-full-course/).

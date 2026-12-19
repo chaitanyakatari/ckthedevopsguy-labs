@@ -147,7 +147,7 @@ Make from day one: one word to build, test and run a project, and every Makefile
 
 ### 🐍 Python for DevOps
 
-Python for DevOps from day one: venv and pip, reading JSON and YAML files, and running shell commands, every line run for real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLPClz8nBHkCw)**
+Python for DevOps from day one: venv and pip, reading JSON and YAML files, and running shell commands, every line run for real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLPClz8nBHkCw)** **Full course: 51 min: [watch ▶](https://youtu.be/DsKXvhwyNqo)**, guide in [`python-full-course/`](python-full-course/)
 
 | Video | Lab files |
 |---|---|
@@ -156,6 +156,7 @@ Python for DevOps from day one: venv and pip, reading JSON and YAML files, and r
 | [Python requests for DevOps: status codes, timeouts and retries (503, 404, ConnectionError)](https://youtu.be/Opwi_py1dOs) | [`python-api/`](python-api/) |
 | [Python health check script: send an alert and exit with code 1 (cron, CI, Windows)](https://youtu.be/nWCGmAyuGcA) | [`python-script/`](python-script/) |
 | [Python Docker SDK and Kubernetes client for beginners: list and restart containers, list pods](https://youtu.be/naOwg1vwaKg) | [`python-docker/`](python-docker/) |
+| [Python for DevOps full course for beginners: venv, YAML, APIs, an ops script, Docker and Kubernetes](https://youtu.be/DsKXvhwyNqo) | [`python-full-course/`](python-full-course/) |
 
 ### 📡 Networking for DevOps
 
