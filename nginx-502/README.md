@@ -260,3 +260,5 @@ Not recorded in the video. On a Linux server with Nginx installed: `sudo tail /v
 docker rm -f app nginx
 docker network rm web
 ```
+
+Next: [Nginx config for beginners: server, location, root vs alias](../nginx-config/).
