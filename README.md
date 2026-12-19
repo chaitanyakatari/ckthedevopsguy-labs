@@ -260,7 +260,7 @@ Nginx from zero: a web server and a reverse proxy in real containers, every comm
 
 ### ☸️ Kubernetes, zero to hero
 
-Kubernetes from your first command: pods, Deployments and Services on a real cluster, every kubectl command typed live. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLKmsqjTqfT5Q)**
+Kubernetes from your first command: pods, Deployments and Services on a real cluster, every kubectl command typed live. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLKmsqjTqfT5Q)** **Full course: 50 min: [watch ▶](https://youtu.be/mfetco9iHkQ)**, guide in [`kubernetes-full-course/`](kubernetes-full-course/)
 
 | Video | Lab files |
 |---|---|
@@ -270,6 +270,7 @@ Kubernetes from your first command: pods, Deployments and Services on a real clu
 | [ClusterIP vs NodePort vs LoadBalancer in Kubernetes: shown live, and EXTERNAL-IP pending explained](https://youtu.be/IxbfeeDznAc) | [`kubernetes-services/`](kubernetes-services/) |
 | [Kubernetes YAML for beginners: a Deployment and a Service line by line, kubectl apply vs create](https://youtu.be/HGdqWsgxYd8) | [`kubernetes-yaml/`](kubernetes-yaml/) |
 | [Kubernetes ConfigMaps and Secrets for beginners: env vars, restarts, and why a Secret isn't secret](https://youtu.be/WHiHilpkf_8) | [`kubernetes-config/`](kubernetes-config/) |
+| [Kubernetes full course for beginners: zero to hero (pods, Services, YAML, ConfigMaps, Secrets)](https://youtu.be/mfetco9iHkQ) | the full course, all six lessons in one video (50:51): [`kubernetes-full-course/`](kubernetes-full-course/) |
 
 ### ☸️ Kubernetes errors, fixed live
 
