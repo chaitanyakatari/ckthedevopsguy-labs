@@ -239,6 +239,7 @@ Nginx from zero: a web server and a reverse proxy in real containers, every comm
 | [What is Nginx? Web server vs reverse proxy, explained with a real container](https://youtu.be/ZW3tAb31V0U) | [`nginx-first/`](nginx-first/) |
 | [Nginx 502 Bad Gateway: every cause, fixed live (Docker, proxy_pass, localhost, timeouts)](https://youtu.be/ndIYcoMLifo) | [`nginx-502/`](nginx-502/) |
 | [Nginx config for beginners: server, location, root vs alias (and why your change did nothing)](https://youtu.be/5MClzn_fEp4) | [`nginx-config/`](nginx-config/) |
+| [Nginx reverse proxy in Docker Compose: proxy_pass, the trailing slash trap, headers, load balancing](https://youtu.be/LvlWgyDDxvM) | [`nginx-proxy/`](nginx-proxy/) |
 
 ### 🟥 Redis, zero to hero
 
