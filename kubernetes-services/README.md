@@ -212,4 +212,4 @@ kubectl delete service web web-lb
 kubectl delete deployment web
 ```
 
-Next: Kubernetes YAML, line by line (coming soon).
+Next: [Kubernetes YAML for beginners: a Deployment and a Service line by line](../kubernetes-yaml/).
