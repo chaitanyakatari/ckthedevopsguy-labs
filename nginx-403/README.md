@@ -185,4 +185,4 @@ From the docs, not recorded here:
 | fix files | `sudo chmod 644 file`, `sudo chmod 755 folder` |
 | Ubuntu / Debian | their own Nginx package runs as `www-data`: check the `user` line |
 
-Next: HTTPS on Nginx: a certificate, and the redirect (coming soon).
+Next: [HTTPS on Nginx: a self-signed certificate, listen 443 ssl, and the redirect](../nginx-https/).
