@@ -142,6 +142,7 @@ Make from day one: one word to build, test and run a project, and every Makefile
 | [make: Nothing to be done for 'all'? How make decides what to rebuild](https://youtu.be/wiCJwstvEqI) | [`make-uptodate/`](make-uptodate/) |
 | [What is .PHONY in a Makefile? The day make test did nothing](https://youtu.be/-OlJ-JkJoDc) | [`make-phony/`](make-phony/) |
 | [Makefile variables: make run PORT=8080, = vs ?= vs :=, and why cd doesn't stick](https://youtu.be/8KR-gMEMLZw) | [`make-vars/`](make-vars/) |
+| [make help: a self-documenting Makefile for a Python and Docker project](https://youtu.be/wgPB9TtQ4yU) | [`make-project/`](make-project/) |
 
 ### 🐍 Python for DevOps
 
