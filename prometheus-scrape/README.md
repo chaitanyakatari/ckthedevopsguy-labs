@@ -43,3 +43,5 @@ Query in Prometheus: `up` (1 = the last scrape worked, 0 = it failed).
 In a terminal, `docker compose restart` can stay on `restart 0/1 ... Restarting`. When the prompt comes back, the restart is done.
 
 On Linux with Docker Engine, the refused address can be `127.0.0.1:9100` instead of `[::1]:9100`. If Prometheus is installed directly on a server (not in a container) with node exporter on that same server, `localhost:9100` is right.
+
+Next: [PromQL for beginners: rate vs increase, sum by, and your first useful query](../prometheus-promql/).
