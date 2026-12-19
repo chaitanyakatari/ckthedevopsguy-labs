@@ -227,7 +227,7 @@ Docker Compose from one file: a real app, database and web server, every command
 
 ### 🔥 Prometheus and Grafana, zero to hero
 
-Monitoring from zero: Prometheus collects the numbers, Grafana draws them, all running on your laptop with Docker Compose, every step shown live. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLfphyIH3yrac)**
+Monitoring from zero: Prometheus collects the numbers, Grafana draws them, all running on your laptop with Docker Compose, every step shown live. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLfphyIH3yrac)** **Full course: 71 min: [watch ▶](https://youtu.be/W4zi88JsLeo)**, guide in [`prometheus-full-course/`](prometheus-full-course/)
 
 | Video | Lab files |
 |---|---|
@@ -237,6 +237,7 @@ Monitoring from zero: Prometheus collects the numbers, Grafana draws them, all r
 | [Grafana dashboard for beginners: from a query to a panel, then import one](https://youtu.be/2NEQ3GUuoKE) | [`prometheus-grafana/`](prometheus-grafana/) |
 | [Prometheus alerts for beginners: an alert that really fires](https://youtu.be/Q9lzX5EKO50) | [`prometheus-alerts/`](prometheus-alerts/) |
 | [Kubernetes monitoring with Prometheus and Grafana: kube-prometheus-stack on kind](https://youtu.be/hI5OkKD1ycA) | [`prometheus-kubernetes/`](prometheus-kubernetes/) |
+| [Prometheus and Grafana full course for beginners (PromQL, dashboards, alerts, Kubernetes)](https://youtu.be/W4zi88JsLeo) | [`prometheus-full-course/`](prometheus-full-course/) |
 
 ### 🟩 Nginx, zero to hero
 
