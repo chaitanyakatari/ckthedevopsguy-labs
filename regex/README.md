@@ -1242,4 +1242,4 @@ grep -oP 'total=\K[0-9.]+(?= status=failed)' orders.log
 
 Not sure which grep you have? Run `grep --version`: on Linux and WSL the first line says GNU grep.
 
-That's the whole course: six videos, from your first grep to lookahead.
+That's the whole course: six videos, from your first grep to lookahead. All six in one video: [the full course](https://youtu.be/hixlQmle0hA), with start times in [`regex-full-course/`](../regex-full-course/).
