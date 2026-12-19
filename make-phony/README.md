@@ -161,4 +161,4 @@ Add a `run` rule (`run:`, then a TAB and `python3 app.py`). Make an empty file c
 rm -rf test clean __pycache__ dist
 ```
 
-Next: Makefile variables (coming soon). Before this: [`../make-uptodate/`](../make-uptodate/).
+Next: [Makefile variables](../make-vars/). Before this: [`../make-uptodate/`](../make-uptodate/).

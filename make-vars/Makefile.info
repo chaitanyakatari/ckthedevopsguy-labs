@@ -1,0 +1,6 @@
+PORT ?= 8000
+$(info PORT is $(PORT))
+
+.PHONY: run
+run:
+	python3 -m http.server $(PORT)
