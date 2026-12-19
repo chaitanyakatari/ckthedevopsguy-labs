@@ -172,7 +172,7 @@ Networking from day one, shown on containers you can see: IP addresses, private 
 
 ### 🔍 Regex, zero to hero
 
-Regular expressions from day one, on a real Linux terminal with grep: find, match and pull out anything in any file, every output real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLVvmFBEuIeyE)**
+Regular expressions from day one, on a real Linux terminal with grep: find, match and pull out anything in any file, every output real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLVvmFBEuIeyE)** **Full course: 36 min: [watch ▶](https://youtu.be/hixlQmle0hA)**, guide in [`regex-full-course/`](regex-full-course/)
 
 | Video | Lab files |
 |---|---|
@@ -182,6 +182,7 @@ Regular expressions from day one, on a real Linux terminal with grep: find, matc
 | [sed for beginners: find and replace, delete lines, and capture groups (sed s///g, -n p, \1, -i)](https://youtu.be/H-n8BMIabGc) | [`regex/`](regex/#video-4-find-and-replace-with-sed) |
 | [sed -i "invalid command code" and grep -P "invalid option -- P" on a Mac: Mac vs Linux regex, fixed](https://youtu.be/25QOo9y0cRQ) | [`regex/`](regex/#video-5-mac-vs-linux-regex-errors) |
 | [Greedy vs lazy regex: why .* matches too much and how to stop at the first match (\K, lookahead)](https://youtu.be/8YTE5pTGtPI) | [`regex/`](regex/#video-6-greedy-vs-lazy) |
+| [Regex full course for beginners: grep, grep -E, sed, and greedy vs lazy (zero to hero)](https://youtu.be/hixlQmle0hA) | [`regex-full-course/`](regex-full-course/) |
 
 ### 🔴 Jenkins, zero to hero
 
