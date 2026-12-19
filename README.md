@@ -141,6 +141,7 @@ Make from day one: one word to build, test and run a project, and every Makefile
 | [make: \*\*\* No rule to make target: what it means, and every common cause](https://youtu.be/HDeM8HO3dNs) | [`make-norule/`](make-norule/) |
 | [make: Nothing to be done for 'all'? How make decides what to rebuild](https://youtu.be/wiCJwstvEqI) | [`make-uptodate/`](make-uptodate/) |
 | [What is .PHONY in a Makefile? The day make test did nothing](https://youtu.be/-OlJ-JkJoDc) | [`make-phony/`](make-phony/) |
+| [Makefile variables: make run PORT=8080, = vs ?= vs :=, and why cd doesn't stick](https://youtu.be/8KR-gMEMLZw) | [`make-vars/`](make-vars/) |
 
 ### 🐍 Python for DevOps
 

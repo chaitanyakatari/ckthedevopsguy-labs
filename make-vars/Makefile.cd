@@ -1,0 +1,7 @@
+.PHONY: where fixed
+where:
+	cd dist
+	ls
+
+fixed:
+	cd dist && ls

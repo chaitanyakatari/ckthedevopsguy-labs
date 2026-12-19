@@ -1,0 +1,8 @@
+A = $(B)
+C := $(B)
+B = hello
+
+.PHONY: show
+show:
+	@echo A is $(A)
+	@echo C is $(C)
