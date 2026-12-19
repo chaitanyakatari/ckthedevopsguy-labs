@@ -160,4 +160,4 @@ This also deletes Grafana's dashboards and data source (Grafana has no volume in
 
 Same on Mac, Windows (PowerShell) and Linux.
 
-Next: Kubernetes monitoring (coming soon).
+Next: [Kubernetes monitoring with Prometheus and Grafana](../prometheus-kubernetes/).
