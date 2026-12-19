@@ -201,4 +201,4 @@ Add a second variable, `HOST ?= 127.0.0.1`, and pass it to the server: `python3 
 rm -rf dist
 ```
 
-Next: one Makefile for a whole Python and Docker project, with `make help` (coming soon). Before this: [`../make-phony/`](../make-phony/).
+Next: one Makefile for a whole Python and Docker project, with `make help`: [`../make-project/`](../make-project/). Before this: [`../make-phony/`](../make-phony/).
