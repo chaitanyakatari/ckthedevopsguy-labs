@@ -234,7 +234,7 @@ Monitoring from zero: Prometheus collects the numbers, Grafana draws them, all r
 
 ### 🟩 Nginx, zero to hero
 
-Nginx from zero: a web server and a reverse proxy in real containers, every command and every error real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLB8rV0GJ_l_g)**
+Nginx from zero: a web server and a reverse proxy in real containers, every command and every error real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLB8rV0GJ_l_g)** **Full course: 74 min: [watch ▶](https://youtu.be/kYdG5mP6m4I)**, guide in [`nginx-full-course/`](nginx-full-course/)
 
 | Video | Lab files |
 |---|---|
@@ -244,6 +244,7 @@ Nginx from zero: a web server and a reverse proxy in real containers, every comm
 | [Nginx reverse proxy in Docker Compose: proxy_pass, the trailing slash trap, headers, load balancing](https://youtu.be/LvlWgyDDxvM) | [`nginx-proxy/`](nginx-proxy/) |
 | [Nginx 403 Forbidden: every common cause, fixed live (permissions, index, deny rules)](https://youtu.be/BNwzP_XoL8I) | [`nginx-403/`](nginx-403/) |
 | [HTTPS on Nginx for beginners: self-signed certificate, listen 443 ssl, redirect HTTP to HTTPS](https://youtu.be/ZdsCpvT_P40) | [`nginx-https/`](nginx-https/) |
+| [Nginx full course for beginners: zero to hero (config, reverse proxy, HTTPS, 502 and 403)](https://youtu.be/kYdG5mP6m4I) | the full course, all six lessons in one video (1:13:45): [`nginx-full-course/`](nginx-full-course/) |
 
 ### 🟥 Redis, zero to hero
 
