@@ -206,4 +206,4 @@ service "web" deleted from default namespace
 
 If you mistype the image name, the pod gets stuck: [ImagePullBackOff, fixed live](https://youtu.be/Q9iivK18sqQ).
 
-Next: ConfigMaps and Secrets (coming soon).
+Next: [Kubernetes ConfigMaps and Secrets for beginners](../kubernetes-config/).
