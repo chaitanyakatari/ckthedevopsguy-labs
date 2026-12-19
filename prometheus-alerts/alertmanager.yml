@@ -1,0 +1,10 @@
+route:
+  receiver: webhook
+  group_by: [alertname]
+  group_wait: 10s
+  group_interval: 1m
+
+receivers:
+  - name: webhook
+    webhook_configs:
+      - url: http://receiver:8080/

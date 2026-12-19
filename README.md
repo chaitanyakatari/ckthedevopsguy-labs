@@ -230,6 +230,7 @@ Monitoring from zero: Prometheus collects the numbers, Grafana draws them, all r
 | [Prometheus target DOWN? connection refused, no such host, context deadline exceeded: fixed live](https://youtu.be/r8Hid5FsQAk) | [`prometheus-scrape/`](prometheus-scrape/) |
 | [PromQL for beginners: rate vs increase, sum by, and your first useful query](https://youtu.be/Hufd8TN_98Q) | [`prometheus-promql/`](prometheus-promql/) |
 | [Grafana dashboard for beginners: from a query to a panel, then import one](https://youtu.be/2NEQ3GUuoKE) | [`prometheus-grafana/`](prometheus-grafana/) |
+| [Prometheus alerts for beginners: an alert that really fires](https://youtu.be/Q9lzX5EKO50) | [`prometheus-alerts/`](prometheus-alerts/) |
 
 ### 🟩 Nginx, zero to hero
 
