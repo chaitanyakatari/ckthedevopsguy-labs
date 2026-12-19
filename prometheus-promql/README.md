@@ -63,3 +63,5 @@ A `[1m]` window holds 4 samples, 15 s apart: they cover about 45 s, not 60. `inc
 - `sum` throws away every label; `sum by (label)` keeps the ones you name.
 
 Clean up: `docker compose down` in the `monitoring` folder.
+
+Next: [Grafana dashboard for beginners](../prometheus-grafana/).
