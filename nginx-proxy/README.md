@@ -265,4 +265,4 @@ From the docs, not recorded here:
 | more headers | `proxy_set_header X-Real-IP $remote_addr;` and `proxy_set_header X-Forwarded-Proto $scheme;` |
 | Windows | the same `docker compose` commands in PowerShell; `curl.exe` |
 
-Next: HTTPS on Nginx: a certificate, and the redirect (coming soon).
+Next: [Nginx 403 Forbidden, fixed live](../nginx-403/).
