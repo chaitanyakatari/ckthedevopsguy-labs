@@ -258,7 +258,7 @@ Nginx from zero: a web server and a reverse proxy in real containers, every comm
 
 ### 🟥 Redis, zero to hero
 
-**Course complete: 6 lessons.** Redis from zero: run it in Docker the safe way, then keys, types, expiry, a cache in front of a slow app, and data that survives the container, every command and every error real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLYfERCSxRl2I)**
+**Course complete: 6 lessons.** Redis from zero: run it in Docker the safe way, then keys, types, expiry, a cache in front of a slow app, and data that survives the container, every command and every error real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLYfERCSxRl2I)** **Full course: 59 min: [watch ▶](https://youtu.be/_NZQQA987tc)**, guide in [`redis-full-course/`](redis-full-course/)
 
 | Video | Lab files |
 |---|---|
@@ -268,6 +268,7 @@ Nginx from zero: a web server and a reverse proxy in real containers, every comm
 | [Redis EXPIRE and TTL: keys that delete themselves (TTL -1 vs -2 explained)](https://youtu.be/5Vq8MmFHLrM) | [`redis-expire/`](redis-expire/) |
 | [Why your app is slow, and the Redis cache that fixes it (measured)](https://youtu.be/eMd4PzRUmEI) | [`redis-cache/`](redis-cache/) |
 | [Where did my Redis data go? Docker volumes, RDB, AOF and the MISCONF error](https://youtu.be/UnPzClan3zg) | [`redis-persist/`](redis-persist/) |
+| [Redis full course for beginners: Docker, keys, data types, TTL, caching, persistence](https://youtu.be/_NZQQA987tc) | [`redis-full-course/`](redis-full-course/) |
 
 ### ☸️ Kubernetes, zero to hero
 
