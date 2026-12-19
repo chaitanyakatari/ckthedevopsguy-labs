@@ -155,6 +155,7 @@ Python for DevOps from day one: venv and pip, reading JSON and YAML files, and r
 | [Python for DevOps: read JSON and YAML files, and run shell commands with subprocess](https://youtu.be/9dFAAthFtnI) | [`python-files/`](python-files/) |
 | [Python requests for DevOps: status codes, timeouts and retries (503, 404, ConnectionError)](https://youtu.be/Opwi_py1dOs) | [`python-api/`](python-api/) |
 | [Python health check script: send an alert and exit with code 1 (cron, CI, Windows)](https://youtu.be/nWCGmAyuGcA) | [`python-script/`](python-script/) |
+| [Python Docker SDK and Kubernetes client for beginners: list and restart containers, list pods](https://youtu.be/naOwg1vwaKg) | [`python-docker/`](python-docker/) |
 
 ### 📡 Networking for DevOps
 
