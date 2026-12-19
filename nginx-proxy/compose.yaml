@@ -1,0 +1,25 @@
+services:
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "8098:80"
+    volumes:
+      - ./conf.d:/etc/nginx/conf.d
+    depends_on:
+      - api
+      - shop
+  api:
+    image: python:3.13-alpine
+    environment:
+      NAME: api
+    volumes:
+      - ./app.py:/app.py
+    command: python /app.py
+  shop:
+    image: python:3.13-alpine
+    environment:
+      NAME: shop
+      PAGES: /,/cart
+    volumes:
+      - ./app.py:/app.py
+    command: python /app.py
