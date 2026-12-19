@@ -195,4 +195,4 @@ For real alerts, put a Slack incoming webhook address in `alert_url`. Slack take
 
 ## Clean up
 
-Remove the 8001 line from `checks.yaml` in an editor. Press Ctrl+C in terminal 1 to stop the practice API. Leave the venv with `deactivate`. Keep the `practice` folder for the next video: Docker from Python.
+Remove the 8001 line from `checks.yaml` in an editor. Press Ctrl+C in terminal 1 to stop the practice API. Leave the venv with `deactivate`. Next video: [Docker and Kubernetes from Python](../python-docker/), listing and restarting containers and listing pods.
