@@ -228,6 +228,7 @@ Monitoring from zero: Prometheus collects the numbers, Grafana draws them, all r
 |---|---|
 | [Prometheus and Grafana for beginners: what they do, running in 10 minutes (Docker Compose)](https://youtu.be/EC7MTr9Loy8) | [`prometheus-first/`](prometheus-first/) |
 | [Prometheus target DOWN? connection refused, no such host, context deadline exceeded: fixed live](https://youtu.be/r8Hid5FsQAk) | [`prometheus-scrape/`](prometheus-scrape/) |
+| [PromQL for beginners: rate vs increase, sum by, and your first useful query](https://youtu.be/Hufd8TN_98Q) | [`prometheus-promql/`](prometheus-promql/) |
 
 ### 🟩 Nginx, zero to hero
 
