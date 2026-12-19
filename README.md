@@ -132,7 +132,7 @@ Bash scripting from an empty file: write a script, run it, and every beginner mi
 
 ### 🔨 Makefile, zero to hero
 
-Make from day one: one word to build, test and run a project, and every Makefile error shown live and fixed. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLQYU4BGFTx_s)**
+Make from day one: one word to build, test and run a project, and every Makefile error shown live and fixed. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLQYU4BGFTx_s)** **Full course: 86 min: [watch ▶](https://youtu.be/AdKGgFfqktQ)**, guide in [`makefile-full-course/`](makefile-full-course/)
 
 | Video | Lab files |
 |---|---|
@@ -143,6 +143,7 @@ Make from day one: one word to build, test and run a project, and every Makefile
 | [What is .PHONY in a Makefile? The day make test did nothing](https://youtu.be/-OlJ-JkJoDc) | [`make-phony/`](make-phony/) |
 | [Makefile variables: make run PORT=8080, = vs ?= vs :=, and why cd doesn't stick](https://youtu.be/8KR-gMEMLZw) | [`make-vars/`](make-vars/) |
 | [make help: a self-documenting Makefile for a Python and Docker project](https://youtu.be/wgPB9TtQ4yU) | [`make-project/`](make-project/) |
+| [Makefile full course for beginners: zero to hero (make, targets, .PHONY, variables, make help)](https://youtu.be/AdKGgFfqktQ) | the full course, all seven lessons in one video (1:26:31): [`makefile-full-course/`](makefile-full-course/) |
 
 ### 🐍 Python for DevOps
 
