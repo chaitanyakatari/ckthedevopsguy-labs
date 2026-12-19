@@ -1,0 +1,2 @@
+# Keep the Makefile byte for byte: each recipe line starts with a real TAB
+Makefile -text -whitespace
