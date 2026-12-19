@@ -202,6 +202,6 @@ The first time, `docker build -q` downloads Python's image and prints nothing wh
 
 Add a `lint` target with a `## ` comment, whose recipe (after a TAB) is `python3 -m py_compile app.py`. Add `lint` to `.PHONY`, then type `make` and watch it appear in the list.
 
-That's the Makefile course: seven lessons. The full course in one video is coming soon.
+That's the Makefile course: seven lessons. All seven in one video: [the full course](../makefile-full-course/) (1:26:31).
 
 Next: Python for DevOps, starting with a venv: [`../python-venv/`](../python-venv/). Before this: [`../make-vars/`](../make-vars/).
