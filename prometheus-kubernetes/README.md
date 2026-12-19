@@ -174,4 +174,4 @@ Deleting cluster "ck-pm" ...
 Deleted nodes: ["ck-pm-control-plane"]
 ```
 
-Next: the full course, all six videos in one (coming soon).
+Next: [the full course](../prometheus-full-course/), all six videos in one: [watch ▶](https://youtu.be/W4zi88JsLeo).
