@@ -1,0 +1,29 @@
+services:
+  prometheus:
+    image: prom/prometheus:v3.17.0
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+      - ./alerts.yml:/etc/prometheus/alerts.yml
+
+  node-exporter:
+    image: prom/node-exporter:v1.13.1
+
+  grafana:
+    image: grafana/grafana:13.4.0
+    ports:
+      - "3000:3000"
+
+  alertmanager:
+    image: prom/alertmanager:v0.35.1
+    ports:
+      - "9093:9093"
+    volumes:
+      - ./alertmanager.yml:/etc/alertmanager/alertmanager.yml
+
+  receiver:
+    image: python:3.13-alpine
+    command: ["python", "-u", "/receiver.py"]
+    volumes:
+      - ./receiver.py:/receiver.py

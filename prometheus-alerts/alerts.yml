@@ -1,0 +1,10 @@
+groups:
+  - name: basics
+    rules:
+      - alert: NodeExporterDown
+        expr: up{job="node"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "node exporter is down"
