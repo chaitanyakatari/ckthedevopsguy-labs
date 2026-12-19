@@ -168,3 +168,5 @@ From the docs, not recorded here:
 | test, reload | `sudo nginx -t`, `sudo systemctl reload nginx` |
 | firewall | ports 80 and 443 open (ufw: `sudo ufw allow 'Nginx Full'`) |
 | Mac / Windows | the same docker commands; Windows: no `sed`, `curl.exe` |
+
+Next: [the full course](../nginx-full-course/), all six Nginx lessons in one video (1:13:45).
