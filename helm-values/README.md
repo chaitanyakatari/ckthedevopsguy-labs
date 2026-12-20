@@ -213,4 +213,4 @@ release "loud" uninstalled
 4. Install `both` with the same file plus `--set replicaCount=1`. Which wins? Check with `helm get values both` and `kubectl get pods`.
 5. Clean up: `helm uninstall mine filed both`.
 
-Previous lesson: [Find a Helm chart and pick its version](https://youtu.be/fNJACJQCGy8), lab in [`../helm-repo/`](../helm-repo/). Next in this course: upgrade without losing your settings (`helm upgrade`, the trap that quietly resets your values, and `--reuse-values`).
+Previous lesson: [Find a Helm chart and pick its version](https://youtu.be/fNJACJQCGy8), lab in [`../helm-repo/`](../helm-repo/). Next in this course: [helm upgrade without losing your settings](https://youtu.be/IiJvwjJ9DRk) (the trap that quietly resets your values, and `--reuse-values`), lab in [`../helm-keep/`](../helm-keep/).
