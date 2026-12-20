@@ -198,4 +198,4 @@ pod "well-podinfo-fault-test-eezm7" deleted from default namespace
 4. `helm uninstall slow; kubectl delete pods --field-selector status.phase=Failed`.
 5. Install `ok` with `--wait`, run `helm test ok`, and count the `Succeeded` lines. Then `helm uninstall ok`.
 
-Previous lesson: [helm upgrade without losing your settings](https://youtu.be/IiJvwjJ9DRk), lab in [`../helm-keep/`](../helm-keep/). Next in this course: one chart for dev and prod (two values files, `-n dev` and `-n prod`), and an upgrade that undoes itself with `--rollback-on-failure`.
+Previous lesson: [helm upgrade without losing your settings](https://youtu.be/IiJvwjJ9DRk), lab in [`../helm-keep/`](../helm-keep/). Next in this course: [One Helm chart, dev and prod](https://youtu.be/XaIiyvMF-v8) (two values files, `-n dev` and `-n prod`, and an upgrade that undoes itself with `--rollback-on-failure`), lab in [`../helm-envs/`](../helm-envs/).
