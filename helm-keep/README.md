@@ -209,4 +209,4 @@ release "shop" uninstalled
 4. Try `helm upgrade mine podinfo/podinfo --version 7.0.0 --reuse-values`. Then fix the values with `--version 6.17.0 -f mine.yaml --set ui.color=green`, save them with `helm get values mine -o yaml > mine.yaml`, and upgrade to 7.0.0 with `-f mine.yaml`.
 5. Clean up: `helm uninstall mine`.
 
-Previous lesson: [Change a Helm app without touching its YAML](https://youtu.be/yNyCREp5l1A), lab in [`../helm-values/`](../helm-values/). Want rollback too? [What Helm really does](https://youtu.be/0DscNgfqWVk), lab in [`../helm-basics/`](../helm-basics/). Next in this course: deployed doesn't mean working (`helm test`, `--wait` and `--timeout`).
+Previous lesson: [Change a Helm app without touching its YAML](https://youtu.be/yNyCREp5l1A), lab in [`../helm-values/`](../helm-values/). Want rollback too? [What Helm really does](https://youtu.be/0DscNgfqWVk), lab in [`../helm-basics/`](../helm-basics/). Next in this course: [Deployed doesn't mean working](https://youtu.be/QdIhX1bY0o8) (`helm test`, `--wait` and `--timeout`), lab in [`../helm-test/`](../helm-test/).
