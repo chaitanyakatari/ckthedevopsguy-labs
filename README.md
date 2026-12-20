@@ -329,6 +329,7 @@ Helm from day one: install a whole app on Kubernetes with one command, then char
 | [Change a Helm app without touching its YAML: --set, values files and helm get values (Helm 4)](https://youtu.be/yNyCREp5l1A) | [`helm-values/`](helm-values/) |
 | [helm upgrade without losing your settings: -f, --reuse-values, --reset-then-reuse-values (Helm 4)](https://youtu.be/IiJvwjJ9DRk) | [`helm-keep/`](helm-keep/) |
 | [Deployed doesn't mean working: helm test, --wait and --timeout (Helm 4, for beginners)](https://youtu.be/QdIhX1bY0o8) | [`helm-test/`](helm-test/) |
+| [One Helm chart, dev and prod: values files, namespaces and --rollback-on-failure (Helm 4)](https://youtu.be/XaIiyvMF-v8) | [`helm-envs/`](helm-envs/) |
 
 ### ⎈ Helm, hands-on
 
