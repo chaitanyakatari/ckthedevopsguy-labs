@@ -212,4 +212,4 @@ Then `helm version` should say v4. Every helm command after that is the same on 
 
 Want to see where Helm keeps a release inside the cluster, plus upgrade and rollback? [What Helm really does](https://youtu.be/0DscNgfqWVk), lab in [`../helm-basics/`](../helm-basics/).
 
-Next in this course: find a chart and pick its version (`helm search repo`, chart vs app version, `oci://`).
+Next in this course: [Find a Helm chart and pick its version](https://youtu.be/fNJACJQCGy8) (`helm search repo`, chart vs app version, `oci://`), lab in [`../helm-repo/`](../helm-repo/).
