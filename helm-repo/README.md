@@ -243,4 +243,4 @@ release "new" uninstalled
 4. Install the same chart from the registry under another name: `helm install mine2 oci://ghcr.io/stefanprodan/charts/podinfo --version 6.17.0`.
 5. Clean up both at once: `helm uninstall mine mine2`.
 
-Previous lesson: [What is Helm?](https://youtu.be/mFhOKe6JGnA), lab in [`../helm-what/`](../helm-what/). Next in this course: `--set`, values files and `helm get values`.
+Previous lesson: [What is Helm?](https://youtu.be/mFhOKe6JGnA), lab in [`../helm-what/`](../helm-what/). Next in this course: [Change a Helm app without touching its YAML](https://youtu.be/yNyCREp5l1A) (`--set`, values files and `helm get values`), lab in [`../helm-values/`](../helm-values/).
