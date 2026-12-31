@@ -340,6 +340,14 @@ Helm from the ground up, each concept shown live on a real Kubernetes cluster.
 | [Helm tutorial: what helm install, upgrade and rollback really do (Helm 4, live)](https://youtu.be/0DscNgfqWVk) | [`helm-basics/`](helm-basics/) |
 | [Helm chart tutorial: your first Helm chart, from helm create to install (Helm 4)](https://youtu.be/pEWNP3D-6C0) | [`helm-chart/`](helm-chart/) |
 
+### 🐙 Argo CD, zero to hero
+
+Argo CD from day one: install it on a kind cluster, connect a Git repository, and let every change in Git reach the cluster by itself, every command run for real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLRfmZEJfmA5Q)**
+
+| Video | Lab files |
+|---|---|
+| [Argo CD for beginners: change one line in Git and watch your app update itself](https://youtu.be/3cWbQnITwNs) | [`argocd-what/`](argocd-what/) |
+
 ### 🐙 Argo CD, hands-on
 
 GitOps with Argo CD from the ground up, each concept shown live on a real Kubernetes cluster.
